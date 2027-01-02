@@ -77,8 +77,6 @@ http://127.0.0.1:8081/youtube.php?v=hg4nYb3jE9A
 http://127.0.0.1:8081/youtube.php?v=ADDSmXoPDY8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/fnmEjPKCEpjKr0qQQqGC-D3iWhxyVj9yzTnW6saueERWN6NCsmKk4lLiehwCDIenEKRkljcDcqg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube臨時直播",四季線上4gTV
 http://127.0.0.1:8081/youtube.php?v=GjXBXz5dl6E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nuUmcN_I4UTXi2vID9d6my_L5XFFNcaYGMVDNPhtYFZng=s68-c-k-c0x00ffffff-no-rj" group-title="youtube臨時直播",愛爾達影劇台
-http://127.0.0.1:8081/youtube.php?v=eHe-Sf016R0
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/wdug5HD7yF09W1zIgL5y3tognHcQiLkAZgfAFBLuCAb3KPYNAP8kNcz1iT3JouZbXsRsRdxv=s68-c-k-c0x00ffffff-no-rj" group-title="youtube臨時直播",愛爾達綜合台
 http://127.0.0.1:8081/youtube.php?v=OyTd6lXP32Y
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/wdug5HD7yF09W1zIgL5y3tognHcQiLkAZgfAFBLuCAb3KPYNAP8kNcz1iT3JouZbXsRsRdxv=s68-c-k-c0x00ffffff-no-rj" group-title="youtube臨時直播",愛爾達綜合台
@@ -467,386 +465,388 @@ http://127.0.0.1:8081/youtube.php?v=b_k6nvrPyqc
 http://127.0.0.1:8081/youtube.php?v=hDFYgQI_8aA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/k7DZFP6UHbItpxGI4EO9VnWpTVOlbAumR4JZ5AmDlXVcLO-K2dhuBErnd7CWMRaWinU5pBMD=s68-c-k-c0x00ffffff-no-rj" group-title="youtube娛樂",4K Leaf Music
 http://127.0.0.1:8081/youtube.php?v=2UUWWRuVMco
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/3Q15sgdb5T5cz_ju7WQs7IpcW5fVPrqEuRmqMKFlInv8a6nDBOwli2TBe29AgZjwSC2JaF_3=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",尼克星拳擊
-http://127.0.0.1:8081/youtube.php?v=UoJNVyUKj20
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/gU9RuzxwXRuUw8icCnET2vxBEKE7vqb7BTVmk1t7mv1DTfZy5M8RPqj01DTQWzj3dcC-LURp1g=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",璦格蓓菈AgaBerrila ch.
-http://127.0.0.1:8081/youtube.php?v=UkCfUaXNcSA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/bU_iq8gkzGyH2VzMDdXzLL7TBX9gJTYMrc_zKM3-OuL4p9CS-4K2C3rb6IywEQnCTO1qzQKx-LM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Ghostkai
+http://127.0.0.1:8081/youtube.php?v=KPB9_jhLQBQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nrS6tFctvjyWv1mKzKBIetHJBfpqwHOpvRFc3KU2P_5yc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Korone Ch. 戌神ころね
+http://127.0.0.1:8081/youtube.php?v=EQTu7-A44IY
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kSh35QAscydmM5JEh4aZkBNlufZX8feABQHya4oewKrbY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",競技場Evan
-http://127.0.0.1:8081/youtube.php?v=CCVRCJdIBXs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nH-JuZgZetLs9PCfcDYSdBT3BdNIhr0vA-u1CfU-xVXbI=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",添財
-http://127.0.0.1:8081/youtube.php?v=_XLPQkf_gr4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/rM7Q-rn9-BCf6nwljyIS-FwT79_mB-j5ZCarmWZgo-a40BvXQxO1sFFKXUhW2CcsSzV6yLAMyfY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Hechi 鶴祁
-http://127.0.0.1:8081/youtube.php?v=93awq2xtRmI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zqXeOxsqDeeZOqDyd1xf8PAe1yVgNT6z3H0YQJEwXsG9IBKDNGVrNZ30sqjOdEkYJ4aRnaDyLA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",墨染遊羽 Sumizomeyuu Ch.
-http://127.0.0.1:8081/youtube.php?v=2ZMc9LfvufI
+http://127.0.0.1:8081/youtube.php?v=nmlhGtre7lI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/vnzn_RiKneABPPnp1-0SO4IAZQRXqVsL5RNDQYGR9GhT-Flm47vM4UJeyGfn4U_gteKqJMBwNA=s88-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Takanashi Kiara Ch. hololive
+http://127.0.0.1:8081/youtube.php?v=t-I_gU13T-Q
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SjCKXoOzpg-ZFkae781knWnQYx4OCQI4UI0L70Q6rdUJyuAVGZ9pH6r37Mzp3ZmmCI4p_x_a5zo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",朝潮小焼
+http://127.0.0.1:8081/youtube.php?v=jj5kdlJjs5I
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/o0g3v-BblXyUUNiFwhdlHG5LqIaL9oJuhbsQO_40AXLgCnHJXf670kqYRAv-1C1CQ5E7k64aCw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",翊婕Jessie
+http://127.0.0.1:8081/youtube.php?v=k0O1f1uFAp0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/l_MbEjpkOa7pEv97gBBjC3Us_LzX_vP9n5C-6YIwtaOfQaY9k00-GWty6QNghlPIo5v3RtvPyA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Kai Cenat Live
+http://127.0.0.1:8081/youtube.php?v=tkRsGOQYIJ0
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-VgTFCL_reVAMP61tbRd0ZLgw0b34xk9JS7iHRbC21w6yiDzYk5v_QCqGFQW7n7lk4vevOu42ek=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",巨神頻道
-http://127.0.0.1:8081/youtube.php?v=IumBe5_QOKM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ZNYTCS_DRE-BiktUKJhklmj3c7NTp_zONL-DS1ALJRFEurfDTGyNdkCIzU81ITuI2QLzjZ0w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Zen Juggling
-http://127.0.0.1:8081/youtube.php?v=RCgV-KjjeYE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/RurFW7lfaMAbs33TCvokXAgxZFwwg1E_S5vumWHgUGc6-Fmid6yx8PkcaB7aeAJg1oVfEY3B=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",- 欣希亞 Live 💜 { 遊戲勢Vtuber }【 台灣Vtuber 】-
-http://127.0.0.1:8081/youtube.php?v=pbhYI9M_lbY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lrUzFdkgwOixf5z_gCuDUcIoLc2HH8_u7FVRY8I1OrY6r0n_LyNQB-z7Gg0SvJ1T-Lu_lsCECg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ChiNur沁欸
-http://127.0.0.1:8081/youtube.php?v=R_eLqAVPIbk
+http://127.0.0.1:8081/youtube.php?v=UWMHO-kGRU4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/PqWXmxfzghQ242SgxlDPouftfDJ6qX-dIqr9VbXzckp8KrMrGy6ylHnSOsKuEcKk_fVFbf5odg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BlueSR
+http://127.0.0.1:8081/youtube.php?v=KgrTF7scGI0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TbCQwoL5GEiDWX0-HaHH7t95xHhTBw33AW9H-oW8_9ji5I_E25IBYNDW1OiDufSreYhgD8Zznw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",栗可蓓歐🌰🐰Rika99 ch.
+http://127.0.0.1:8081/youtube.php?v=ww5YJqqIruA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Aj411To2YKsCQknKKHG-0HaPc_ZnFcpULIVMieZ01oaJwGq18mLh4apFWpI21FeCICKAL_KJQw=s88-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",熊貓Rachel
+http://127.0.0.1:8081/youtube.php?v=Y3GF8nR5opM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nU5tTmg9jqKPZD5Za0uzi9PkNC16swdTXULyd-8uGbkAgMb1ZevB9atVxn64yvnOj7rBYhWc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ikeacpvp
+http://127.0.0.1:8081/youtube.php?v=qoFpBGajzY8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lRMkZZVA-tCj8FtkqrXNBPC9AVqWP2Td5DHFH2sL6NYjVEWkIrBQ6moS4-YgCIX64eWkVSPx=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",期末專題 ch.
+http://127.0.0.1:8081/youtube.php?v=pmhpsZmMlOU
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mXcKDFI0nwtr-MGaLlOkB8gwcdcY0L9n0bECD9yypxvg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",卡苗遊玩中
-http://127.0.0.1:8081/youtube.php?v=uUM8E-Ay_Ik
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_NbxY0LXXt_9V71OMoUPaAOSWa9vrdXhxGlLewxfHh8sHTVN84me6ZKDql1CewrQR-vM1-WngEo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",小清水 透 / Koshimizu Toru【にじさんじ】
-http://127.0.0.1:8081/youtube.php?v=hiO3avxy6mI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/8C58UKMXvaNXojGE8ClIZUqTAexXATNijpEkhnNXCiflnk2HwR96Of83lZpfFl9QRoI4N07Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",修分靈
-http://127.0.0.1:8081/youtube.php?v=rI8sRQ6dil8
+http://127.0.0.1:8081/youtube.php?v=jRlfAN2K0nw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Zx4Aw0FWIYnBJa2VZJWn6m_O-hYHGHy8mVe9BsdyiA6yzIYXpc-s1rlNXDcCZKdEy4a6qFWNMEY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",李帷
+http://127.0.0.1:8081/youtube.php?v=TxAUW_r99dY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lBR2WoXWscLmYRBvwkwJBQR8-hkPl3aWzEZWzIlRLLG2hJMY-JZxwQ7Cc_EGqcyxqbzfMEzi=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",空澄セナ -Asumi Sena-
+http://127.0.0.1:8081/youtube.php?v=icOxgZh9Aac
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lvV2qH7DghbbBiQaDBtA1gS24tHzn-FCt6S5Ba3e4tRMuD0bmg9PGjQExh6pZZ3aJhm8VQjoIlI=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",胡桃沢りりか
-http://127.0.0.1:8081/youtube.php?v=2J_9A-kpCm8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TttoT1GkmoY21ZIkJRUs0-1r1BWL_y9J7KjCIFqSxydtG8YlFeltU0KyCHC6bYhsnNOoeho7gw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Shizuka Rin Official
-http://127.0.0.1:8081/youtube.php?v=ttxpEap-n8E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/k5cVF6C4_wfjYaf3iNU9ZfqTUZp6nwk_f4_Jid3VPIMJcjQj4Zll31sdE0J3yP1HEJoNtl0gyho=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",紡木こかげ
-http://127.0.0.1:8081/youtube.php?v=Y9ZUYybSDzQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zUAyOIN2exJZJ6d8NGO6XGpLj2FnZwkN5VlEtkyiW7uBb1B26RAsBqXtqQy3H0QCwHu8vHFVRg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Varis Hemlock 【FIRST STAGE PRODUCTION EN】
-http://127.0.0.1:8081/youtube.php?v=H6367jv8Uyc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/aOp9IoN3WeNl31jsPiK0Md0YK09fWIRo40EX46osFN1yDitZDOB2ikCG6lUdAwu6rlFVhRAN=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",保全程哥的日常生活
-http://127.0.0.1:8081/youtube.php?v=laSts8DKKT0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nQK-zkjC6qEqF3w0UQ6xw8dw7sN39A3OfW2dbHsr7HKjRdUcbm1ac4mM7MKqwLFcN3Bcm83ZBA0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",V仔獸
-http://127.0.0.1:8081/youtube.php?v=EgrGqUda68I
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Lw3SYAMCul5_IfMjnxRVegjQ6WRYTLv-i42dCr5_W53_QZI8QWL1Y_5-8Yllft8YGT-OsXgtPA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Mr. Casper
-http://127.0.0.1:8081/youtube.php?v=Jh2asx2-h74
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/9BBH9CUOgh5foGiz3b-GqVP91EHU-kqZiVPkaA13cDH4ANVcqgl2LPOhadaAHIrqLwcNsvF6=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",諾o犽 Noa CH.
-http://127.0.0.1:8081/youtube.php?v=COkDui8Fxuw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/fbMd--_SbwXqdkzBvNVUqVgjeSzuWnn_9-e1-7X3Teu3lkBA0LDfXJGr-ltfExWQUN5_2OMU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",龜龜
-http://127.0.0.1:8081/youtube.php?v=wg6hBbbyQ0s
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/WmRqfDTjPay21ys8XrTbXTsm0NZY_guipg95cSBgE05S98ApjHL1N_zcq6j7EDIj45mA2eNkhw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",黯焰冰司
-http://127.0.0.1:8081/youtube.php?v=_65JVw0zll0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/exRDmNf126pgiRu2J_UT_MBhhyb3MXJX-LkobQGp4QaCXNYJOUua0pe_P3sHN1weLzc7JTIT=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Nitya Ch. 【Phase Connect】
-http://127.0.0.1:8081/youtube.php?v=hCBg0iVfkHo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/uDgagnIxN9ppPZV-FkD4t3ylk526KLNfKEIMmXNMgHb21CDjJ6HJIeBJYmqCcv60YRJ7xLfoSA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",嬌兔
-http://127.0.0.1:8081/youtube.php?v=1FuaxQThw8E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/g0_gjmFZuHn48vhjueUeF3ShroW1aO8lxyBghrMdn1bT-auVmSIvlkXh8VSAcpv16NMB_gyw4Dk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Cinder Pola ch. 仙杜波拉
-http://127.0.0.1:8081/youtube.php?v=6-FbZcppsVw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nWvub452cuDU6x6yq-cYA9Eqmi11hN0RuPjeOm94wxYbA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",The Jooomers
-http://127.0.0.1:8081/youtube.php?v=9iDlpdnrQg4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nD4hnaIN_ZI9jVWOZeNtMdDP8BmSvpjXYIXZIcP9TQSbrghFPlVvmRRcT3r6uJoC5UJ89rU5O7Y=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",INVINCIBLExyt
-http://127.0.0.1:8081/youtube.php?v=A_4CSXMFXbI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/3E8Enk5t9C95O7l-A-gi1lArZFWAVzOMVJ1aS7IfnxUsdUH8uPsZpZy1bw_4nvMc0K6o2yRP4A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Jynxzi
-http://127.0.0.1:8081/youtube.php?v=lltZxSP8hto
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/uijFzBbTBtPt4V1smcRj2XQP67woHsQOo__z3T06LKSuUNZ9TM2fKVss8Mef9PBev-b5Oq3L=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Insym
-http://127.0.0.1:8081/youtube.php?v=fnBzhq7BmJQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lr0OI7V3LkTXLPjd2gN17vARIsZQ7Lkv5Y-vKvORnq6AQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",LVNDMARK
-http://127.0.0.1:8081/youtube.php?v=i1sS1tWb2ek
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_k0k7d31m-qKQ_9WFWT3o8Q-alW5p0Y2yCGPpcx0mnqb7Y=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Distortion2
-http://127.0.0.1:8081/youtube.php?v=5oUB_yBHsTg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kqMPauLvqMjSc9TT6OE4nZ7CE287wbG3N4L0qGvjx31vs=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",復活邪神
-http://127.0.0.1:8081/youtube.php?v=Rq4iCEQRIac
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TyX-JsAEr7vDCyejjzLKTOOckryQSXRcVZ-GL7Qu8hhuFGedigT5d1PL0zoJysmG7MG_VIcJ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Zzz Red FF☠️
-http://127.0.0.1:8081/youtube.php?v=erTzDymQ5YY
+http://127.0.0.1:8081/youtube.php?v=OjHUsvlrxSs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NLrvgYzmycwix0vc0KqftsCnEoWnrcZUOa2GL3-odhHmMIsnaRLxfTi5IWk_FNwl9PHSmVX7bg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Faizzzy Gamer Op
+http://127.0.0.1:8081/youtube.php?v=Xe3EZHfnB5w
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/jz0R0trXQQyYzb66FwotMayUCCdOogexaA1QRdyP_bwWDgi2OBQH_Yo9K9apNWavCaYfp9_hy_g=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Brad Hahn
+http://127.0.0.1:8081/youtube.php?v=DkIE6oUpXiA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/UWtxoXE5CuK40B-gmE1gekB78n3YtAY3Yn1phMk69xADk0jsM4vXnO40CYXYQmJIgP-0CM9esaY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Fubgun
-http://127.0.0.1:8081/youtube.php?v=Bf_vX3bBrD8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/cWd_bSHTEqZlO3x3levfEX3amrkLsnCvhUgJ_Ll65sifzltx9Y9AT0N1WZ_KV2e6rJKvftmzUw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Rita Ch. 洛特斯莉塔
-http://127.0.0.1:8081/youtube.php?v=A7F1bNy7yAo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/JLlJ8RWbTCQcweKxjo5yBR5q5xYGNcVbHqMaaGlTNrX2imn2KoCVigMteBLHX6YCsqQrjeVY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",冰塊王子
-http://127.0.0.1:8081/youtube.php?v=3-SPSUtIVew
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/GtzWlxB4Tddlr3btSaaUeNFMAhrIZK8qcjKkrM29n_Is9pFOIvH8UHt6UKd2EKN72Ehts-htjA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BeastyqtSC2
-http://127.0.0.1:8081/youtube.php?v=kfHVzM839Dk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/vhQPu_XImYF5GEjMLMbuEA_IFnGTbvBK7kpvvA7dX_4SJ0F_Pgy7TbG8ZwBtn3vCTX0D9EApFJ8=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",RetroGames Channel
-http://127.0.0.1:8081/youtube.php?v=LvL6qFYuBKg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/idbA2oCRnbl10VKSFd2_GVJBFhZpbPcq9JJRBw2UjNzqNOGdwVuojnfzoffKxQ7_7LRyf-9imDo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Finn TV
-http://127.0.0.1:8081/youtube.php?v=-kS0hjVK-pM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lZkAtj1_3czR5nwV7RKdBp3tFNqfh3qXsJ5v_C7gTyXkE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Xaryu
-http://127.0.0.1:8081/youtube.php?v=LmHU_KcSVk4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/QdnNsA--4Dv3gxPXn0jIROwTU9NH1GrdgFAwaWZAFv1LUG-KhQGSrJjkjDmyeOrOzXmCj5CwQw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Tororo Ch. 猫麦とろろ
-http://127.0.0.1:8081/youtube.php?v=DfjR0gKzHTo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7U1ExK2SGQNOLoU3ju7XqpXXUY6lCmUpMeMBOUI-xIrgMkowjxLnlc6qIjpek4uW8CGfSLtfJQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",7BitMax Live
-http://127.0.0.1:8081/youtube.php?v=UqU1MTLOnNo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2OBO4uQTNF3iRLCOYBmPSI-f7fQvdGzXKgqDI0N8ViP3xMXr9oJshBWFeOPF-8qAG56J53n3SQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",NaveGreed
-http://127.0.0.1:8081/youtube.php?v=YT1nbScx6Ac
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_QN7ZLg6wOZvIXHDx5pIo_Nq5oWveGLvtNc9pQCTSlyT3rBl9JQD6O7oWdWhcF4CQ3tsPgNBUuw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ひずみ 歪 - VT_Ch  / Hizumi_Hizu
-http://127.0.0.1:8081/youtube.php?v=v5TqimwQbTI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Hf5JfCPUPeIFCkwQROERGI0zrF7HbAaCsrC2ASJhkJGX1Tv0XE1IDbxuZYLFI0AytiLhIWpA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ねくろちゃん -Yamaguro Nekuro- /あおぎり高校
-http://127.0.0.1:8081/youtube.php?v=-j3ckZn4OcA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_0_SuenjzMocr2OTOHbGjEin5FcHOy-vRroLcEZtj0WfUMEQXVQqbtEuRaa-tIewyjbAkffR=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",DrDisRespect
-http://127.0.0.1:8081/youtube.php?v=gu2e2-NfugI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/425WHuf3FdcnBXy2eTNfRRsOBI5kFMrjvFZN7IViiXY4cQ4C-BSO8Xgjli89PUfVFRMgc5qt=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",SenseiTenacity
-http://127.0.0.1:8081/youtube.php?v=jOj01J8MweI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/h8mp1BxPpOk0LQC_uc4oD-Pedgkq4_QugTb3hffJKvJG_8j8-UFRGQ1f1Dsg1Hp-IeGyYY3x3g=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",sKreC
-http://127.0.0.1:8081/youtube.php?v=ZkqvC-mPP6o
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/00XOHDyvXeEvAZBaEWEFaYutwPpu4A-vKyMQezZ4Wkqn58-IjPMeHt1oRXhctasXZiGCgD-_6w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Jhay
-http://127.0.0.1:8081/youtube.php?v=cLN6cSklVpI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/sZ9UrkBPbF9CpASHKvGQ1UZniNpi7-01boHEThdaB6dxQBlQtiKD-q2w9cIvLKQ7LWY6CUVNgxA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",GREAT GAME ASIA
-http://127.0.0.1:8081/youtube.php?v=p5OMeGMEqo0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/P09ZIuKpeOCu324P-uuy4nLmzBNlDnZFlLMONQltA8eDHvbprVa9W1mI8ejTxfQcLxkCSHzFvA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Satoshi Channel
-http://127.0.0.1:8081/youtube.php?v=miMLixKaOSc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NzRSIt5BoLnxEiDH5UkvupTitneGdkJE4qYjPRqyIs-gciQJanb6nuSwfY2KKRyFCkSlzkS4LDk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Alfa Ch. 艾爾法・戴蒙
-http://127.0.0.1:8081/youtube.php?v=4eNN6qQJYdk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/1PUIzQ4VUbbJmZmtq6qus6h_PCecfQpEow6s-9-Q7Qc11uKM9ZykfJV048wG4GliWnehLc2JEw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",マイト
-http://127.0.0.1:8081/youtube.php?v=d-lPy4p2yNU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SwFAvi1Mka8MZtTBsT5Hvn2Dhhsmt_c1ycdQC8PEr31B6rkFuiZD-n-AZsWDdRLKDaIw83yvMXc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",雪咲ゆうか / Yuuka Yukisaki
-http://127.0.0.1:8081/youtube.php?v=M5s8QJ3HCXI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/dK94fDafoPuw3yuO4ycS1EgAWSeFd0lOR-kHU_4oAW81yOCyvl4BCWabBmUYFRmROX7Ab0Q2=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",SheefGG
-http://127.0.0.1:8081/youtube.php?v=I-ZxEPOqtsg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ELOJLCnnh76X6TeakE_-GSvMw6GyxUrRWaYzSp9eJPARXOERdBpQmIavqU5sNer9YhuFRFLZ0X0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Nova family  official 
-http://127.0.0.1:8081/youtube.php?v=xk8cqLK-epY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/H-5nXdlRfBtsHYn7T4pC_S-SNPKLgwrX4ZiAqPShuFnkl3V7T9nILi5EvQDmFrCK_a2w1jMAtw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",VVsu Ch.微思
-http://127.0.0.1:8081/youtube.php?v=CmEYWubw508
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-NdYG6zxc1FGoUCCrdPT4mxHR4vxyCLVDTpPKovbiqSwXdJDyULomIYMG-HYp6aGIiIw7ry06A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",きらり☆ももんが
-http://127.0.0.1:8081/youtube.php?v=aQtWCtG2u4U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/BEeAjAhce4iNmxLeyeEldK0vUwotb6lU4m0ZRjX-GvagXQpWlhlcY_c7RxtfHhwlcy-N8-ZTUg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Valkyrae
-http://127.0.0.1:8081/youtube.php?v=2caFDRdGho0
+http://127.0.0.1:8081/youtube.php?v=Q6LnJTqBKJk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_k0k7d31m-qKQ_9WFWT3o8Q-alW5p0Y2yCGPpcx0mnqb7Y=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Distortion2
+http://127.0.0.1:8081/youtube.php?v=CS3y7bVmOFc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/C2pBXYUTPn5DQp2WGAa9-5mGILNB-Q7wNHqfLbiMIV0_U_5dtswcuFx2iShL25EGyuwogup-1Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",牡丹露露 Vtuber Ch.🦴
+http://127.0.0.1:8081/youtube.php?v=vGy6RfWJMtc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/uG2BEQsDqq-aTIbff80d7THTDR2et9iQcyAu0FdLRM5rAK6p3QWmSu0zX9u17_q9W3xfgnZn=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Meloco Kyoran【NIJISANJI EN】
+http://127.0.0.1:8081/youtube.php?v=Hl5nYuqH-BY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4o8-mW4tvAP7rB59zOFDYH25J8wVTYn00lvlgbklpbiDZ3-NS8-YusIIHKIfX-_NS6jaaGVD8OE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Ayume Ch. -猫宮歩夢-
+http://127.0.0.1:8081/youtube.php?v=NQctMFM7MaU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TttoT1GkmoY21ZIkJRUs0-1r1BWL_y9J7KjCIFqSxydtG8YlFeltU0KyCHC6bYhsnNOoeho7gw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Shizuka Rin Official
+http://127.0.0.1:8081/youtube.php?v=ttDTvRPipnw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/W4JeRSSgoDvmNEzAPw2bRjk6T5OELgQJPz3ncD3gY6bb6ze9RoASlIrxwLfKmpGheDCCnBQOng=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",OP Demon ɪꜱ ʟɪᴠᴇ
+http://127.0.0.1:8081/youtube.php?v=vhvru2Q20nw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/AUOlG4uQ1f5g76yBQqUOQuDooSGvOPXaJwfZQd5bF-nEGyOCl_Csi_d4XMqq5aLBYT-PuJN4Xjk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",牙白 Yabi Ch.
+http://127.0.0.1:8081/youtube.php?v=VqwI6vIUemA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/g0_gjmFZuHn48vhjueUeF3ShroW1aO8lxyBghrMdn1bT-auVmSIvlkXh8VSAcpv16NMB_gyw4Dk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Cinder Pola ch. 仙杜波拉
+http://127.0.0.1:8081/youtube.php?v=S_6xsrXQzBc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/CU708MbFZE9EbZ7y4wvoDP0KGI8bnCqhw7oh_dh9e2uXCvwj8yTpvjBwJ1jHDry2IpaPBzy7HA=s88-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",鹿乃まほろ / Kano Mahoro
+http://127.0.0.1:8081/youtube.php?v=pwcuYhfOtgM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lr0OI7V3LkTXLPjd2gN17vARIsZQ7Lkv5Y-vKvORnq6AQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",LVNDMARK
+http://127.0.0.1:8081/youtube.php?v=q0p_UwwXnyw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2YFpeZrOXmIm0pJxyiHv4LmOn5Zgtw_87Mt5RtBBhNZoDRS2qWr8adF0zS8b8yBwW_BfL0hi=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",IShowSloooow
+http://127.0.0.1:8081/youtube.php?v=VnMbUDDcK_c
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zUAyOIN2exJZJ6d8NGO6XGpLj2FnZwkN5VlEtkyiW7uBb1B26RAsBqXtqQy3H0QCwHu8vHFVRg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Varis Hemlock 【FIRST STAGE PRODUCTION EN】
+http://127.0.0.1:8081/youtube.php?v=qfeXYCftsr8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/p8Z2QFh1plE1k95qjB6Dtcf3evY_Jt6G-P04E604NnDulk9qUFEVY1HWTApKAa4eTlbag7Bdhw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Veera
+http://127.0.0.1:8081/youtube.php?v=gtvGPFniMvs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/5fxmdfp-3zNJPbLDGL1KD-KjlC1k5eVMzF-qnJx5H6IvAXOiVqY6jo23TFk8OtoNnwEZbUKy=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BADNAM  GAMING  
+http://127.0.0.1:8081/youtube.php?v=roo8rxQY6Hs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4q-RW8GFz_kUpl256WoXgRk-_rJ0FbZobiK6tHfKB4mxVlTC6qIxNzv-mLAcOYzZPt8NXs08WQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",萊維亞 / レヴィア.ミラシア ch.
+http://127.0.0.1:8081/youtube.php?v=wOvqTW_8uIU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/HfuJaqA9LeeCJnBxXv0vLgI40AGYNTsjOmPRkCMpo0F5pyuwDmM8iRDNFui6AjiKDx1uSnIpjzU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Vanilla Nyoro 香草奈若 【浪海數位 RiyarDigital所屬】
+http://127.0.0.1:8081/youtube.php?v=paF6Sj5pcro
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qOaePmfo17fRXVEncz1xAvrNsrb-qRVOpsBxNUdtbclMu-UqtvhfFOm2qOaT8wxXxLLsFT4dHw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Nova Army
+http://127.0.0.1:8081/youtube.php?v=A6zn-WsdmCw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/oCsnLb3R4HB3S3KmqydFMMH38yU7PyEuFTMqfsDY7L-ZFZKOCreejpShO5aIjV_C_OfWi4udOQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",颯岸
+http://127.0.0.1:8081/youtube.php?v=U3ZOHNWSfE4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/0nPajPeDi768OyVl5dh9mqfFAaC0Wvb6Zc8mDNQyYxLkYIiDnT7GSuGILXuLJhPC8c6ZKvVBDA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",TRP GAMERZ YT
+http://127.0.0.1:8081/youtube.php?v=ucmnhGOPWSA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/QUivKtpZ1MpHN3fiTp0eaNoYCAHiFGQvtADyHXT2pTHq4tvHOlQ9AyEIzWkPoGuh9V2uYryt8xI=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Shiya Ch. 楠橋詩耶
+http://127.0.0.1:8081/youtube.php?v=jW9YL9KiJD0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/uijFzBbTBtPt4V1smcRj2XQP67woHsQOo__z3T06LKSuUNZ9TM2fKVss8Mef9PBev-b5Oq3L=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Insym
+http://127.0.0.1:8081/youtube.php?v=ilM-nvTQVxE
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VK6Pt_1QbKF6MFzkri6IAk8F4Haar2RkULrQdeLYoDSRK-ZHqRRJvItMkCQWoGbCDZW8PojqbQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BIPO LIVE
-http://127.0.0.1:8081/youtube.php?v=ZCXYbA2MtOw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/9sv1tgcWXZRCimqE8fCAFaU69X9XIjsMxf1RcAEpj5YRroc123OV0dJ2C39AIlA2R9aoitjrnQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Roffle Lite
-http://127.0.0.1:8081/youtube.php?v=ynsN-tBuSNU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/S-IEv9kfrRmDEIwproEQEu_8Bm_qpT9cTjp-xG5gxW_B2eRw3UWkEvg8vsc6IktLdDzdphEGJA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Casino Carisa & The Mayor
-http://127.0.0.1:8081/youtube.php?v=hHDqs_F0nwM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qynLTjpUAn-L8z33PsCoyFb71lPaQZw8X3y92v4Al-QIH2cqSHjnPMl7vdiZpXbrs1YwmpgatA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ds lily
-http://127.0.0.1:8081/youtube.php?v=MNs-CVbizw0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2EOH3CtXU-0AwUThBer4vTwzcVLUWPabR4z_fKBE8julGtjV4trxdFQ_3tj4GS6RG1soq7lR=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Adam Vs Everything
-http://127.0.0.1:8081/youtube.php?v=PN7R5YMM7t0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/GZSC-ii-orlXJPbK04-a7oGQlytDuGEB8DlZerqpPQBvqEpo1bID9qRiZq-KjPBv7i3_zyd7_pM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BeterBabbit
-http://127.0.0.1:8081/youtube.php?v=INv3vHpqc9U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4Wld1OLDTqadKMHuVxYuyLjUBLVywvG6VJ42DmDH9fsWtsUvJo8WuPOZNEON_Bxukt2ORjto=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",WreakingHavoc
-http://127.0.0.1:8081/youtube.php?v=PpuergG33ZY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/xTxeoI6uyn2IK1S35OHAX7SjWLiVJZO7n1taGZoJn_mqiJUFuiRhnmL3t83qbvrhGCB-Xe6kkqw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",【Eson 宇辰】
-http://127.0.0.1:8081/youtube.php?v=BzDLMgc4BBU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ZoB6VSeBcDvzBNFa40L26VTXBDQC0_GlJLhXEX5Tll1o8qbejvQW9pswG-ZG4rG36hv2C1Nz=s88-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Ninaninin
-http://127.0.0.1:8081/youtube.php?v=hWS9ithn2Ws
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/C-z5iG48Tffh8DCtCeZUdACHZi1DlZUkEJU7Us40wBIvfFkpGijIf1wmWJqbtpbCU9KLOI4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Arcana Ch. アルカナ・グリミィベア
-http://127.0.0.1:8081/youtube.php?v=4CHo5cGNfGE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/LZvxWgN4l8yWgideIH639AP2Q7gVJy_JMjBSSWQMiVVus-tsvdZcJsgusbBi-a77FxWk__TAzjc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",TRÂU TFT
-http://127.0.0.1:8081/youtube.php?v=UMXCzPVeBFk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Bq7qCI_iFfZ0zvH9bNSqwQOPIgarkvXYPKhaS_oarkBxYbqBStx30jNg9tilxs6EgHl29Gx-=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",DRIAN
-http://127.0.0.1:8081/youtube.php?v=OK6xLXpy-M0
+http://127.0.0.1:8081/youtube.php?v=sQlpWiZUzCg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/RfbgzHP_DkK4hQ_mXoOKoP-D0zEDsG6ruq1zJnVUqUnH91gFiVgs-oFIlRzyO_k-ROr7cJBp=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Zander Netherbrand 【FIRST STAGE PRODUCTION EN】
+http://127.0.0.1:8081/youtube.php?v=peVZe42FUTc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ZC1MkvTtk65X85HTWZo0YnsQKVsafK4MfKtMcx1OfzPYUp6aGyJw4uNs9BJ1s0McqmdGiIjGug=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Denesis 老釘 デネシス
+http://127.0.0.1:8081/youtube.php?v=sOVIGHSHDTw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/dK94fDafoPuw3yuO4ycS1EgAWSeFd0lOR-kHU_4oAW81yOCyvl4BCWabBmUYFRmROX7Ab0Q2=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",SheefGG
+http://127.0.0.1:8081/youtube.php?v=hl97i0tI130
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Lw3SYAMCul5_IfMjnxRVegjQ6WRYTLv-i42dCr5_W53_QZI8QWL1Y_5-8Yllft8YGT-OsXgtPA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Mr. Casper
+http://127.0.0.1:8081/youtube.php?v=-Nm3MRngsA0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/9i4B7Dl_nijW7md9nCAhAe7vZ2mtABcWE9c6CrhuXRww219rz27NrUBZU5xcg0-WPe2aPaGtKw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",魔幻影 Sksnki
+http://127.0.0.1:8081/youtube.php?v=ZXiQC_CwSUU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/JLlJ8RWbTCQcweKxjo5yBR5q5xYGNcVbHqMaaGlTNrX2imn2KoCVigMteBLHX6YCsqQrjeVY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",冰塊王子
+http://127.0.0.1:8081/youtube.php?v=v_UYvtvBKDs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nM_t4Oscx9WrJgyhCZevbGAWx536flmzJ1czNmIz_2oSbQFd83UabfaZ7DmVS0muBMZ0xfrwAA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",RineeLoyyy
+http://127.0.0.1:8081/youtube.php?v=ZKxrBzMAA4I
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Zk93IlltUVp5Eqnj3HMZHAHp6IwjYsE85Hvo0HBa_qwRltOVL3_FogXQTpMqONyfK4pxXkMq0eE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Syusetu kohaku/秋雪こはく
+http://127.0.0.1:8081/youtube.php?v=vEWvgoI_LbU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/i_taN1yz86d8dSGo9cSKGEy9qI7-Lq7hiTeoT_hDjF1XyLZeycU7r4QBZZ7vklH0e2IP8fR2=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",サカキ=バラ【Shadowverse: Worlds Beyond】
+http://127.0.0.1:8081/youtube.php?v=8ySceXHQBOk
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VHrDAe1FaUlwnnB7Qqv20wrSf3nlGH13-qARCNaPW_cmUFngeAi1va_IMPi7wcR606b9B7Rp=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Feinberg
-http://127.0.0.1:8081/youtube.php?v=ZWrF69AExY4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nBg-8KIZD6CbZHCo8ws_H3wbgr9EEEe-EAQIblau-0yD35STcpzjk2MGdR8YMAm38L2u6RkglUk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Mangs
-http://127.0.0.1:8081/youtube.php?v=1i7IgnKA7xA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/BOvmNoVHmRXohWWBMPn6QZ10rrecah-5zFyYsvJPysBCsQmRAFmJcBdsrMBmL_-jM6LOsJZQc7U=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Hey You Video Game!
-http://127.0.0.1:8081/youtube.php?v=wVnkKZDORoA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/xT1i1xe6RcunXY_nUgxXG8PGShA9JIqUXKZb6HPzEG-DH1XI1sEKznzTp9m7WcmKPGmcx49zjw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",XTheFarmerX
-http://127.0.0.1:8081/youtube.php?v=srCidH48WYA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qZXTCFqXJcv52mQLlls7ygmV0V-9vMJbXAFWCxNzKjHKjZj-MsICq-E1nz5_7SP3gQpaQaaPMQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",あいうらら / Urara Ai
-http://127.0.0.1:8081/youtube.php?v=vvJyPWym1Xo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/OQztVkJkIxB6rzM6t5mq0ZGCx4KSkqfbhDrXNzMhE3IPKS3Ee4_DEno27G5X2G6VuClJf-efumw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Eido
-http://127.0.0.1:8081/youtube.php?v=uFrWkkOrBc8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/RJYuo2IK8bNCGor6U4jd0PyMMhZWO_ubup-hhVW8a7ha_HEpkVF2UaglkuOTrXBtyzd3aHXn0A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Stract
-http://127.0.0.1:8081/youtube.php?v=5NukbFT85Z8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/dBF4Rrp1rRbaQRIVcsRjc90_B7p0MWu24XgKXyfBHFRXe52nwAB0vxv0svMUhrcE-QNZxxIuQA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",ImOw
-http://127.0.0.1:8081/youtube.php?v=I2oBFDn5FjQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qexj8QYt8NfTWqgq-rvTZr3vI6mA-VFkEJHenBwFaTH1NSrhBiYdrjCnVlH4PDLsKgXNgu-cmA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",FrodanTV
-http://127.0.0.1:8081/youtube.php?v=Ui8iaDla7BY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/8l47F3CMMR_ij0LhxG73BALYC1npf54aBIj9DbZf-kNg_Itp-1HwAZzOXk9gu-xE3AynsA7r3Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Dr.NOVA(e) Ch.【V4Mirai】
-http://127.0.0.1:8081/youtube.php?v=oP5Zb3KWVjE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/OQvwSgDlmMx-9_RPbuSGrkjTbzWGzHKIMborGpuCzXZquEEWFvPGfDrU5GqiK3rUoVTPslmBiQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",GunzCOD
-http://127.0.0.1:8081/youtube.php?v=o7v-x_szooc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/0T6JGYkZt02yhl1GTnQiR1PXNh2ivFRRBAcwqqlGLneF77hEFaWaQBilg1RPRh6iz2GLO3WTrig=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",flyann 2
-http://127.0.0.1:8081/youtube.php?v=TGsk41pmnOo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/8qc9FokAq05ZqqPIKuJVkupx8_nAXgfatVJdUvmDmneB7I9J3UkjVwARavjUASU2j8moQNT8=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Veilvet Whitmore【IZIGENIA】
-http://127.0.0.1:8081/youtube.php?v=E85x6cWEVoM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lj9dwplKajn4vmnaqwonVz2jFSDr26GkirGP0g0uor_uk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",HomeSliceHenry
-http://127.0.0.1:8081/youtube.php?v=y8TMA14rhOs
+http://127.0.0.1:8081/youtube.php?v=DGbpkLh7KVk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/w57uCPUF0s-U-slYn7jgN8ovO5Vh7cFTNPptSAtaDvNJHPAPM2Y2DEHodobViBNMS1jz1Vuu=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",羽鳥楓鈴 Karin Ch. [HKVtuber]
+http://127.0.0.1:8081/youtube.php?v=j5Ch_S81BlY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/uje9M_OBcD8qp7PdrEzDohCnxeXvUK_E2fU8tdVOT77t1uNBvsdFbIa95zXYYVRmJPGB3wlPJeY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Juicy - Clash Royale
+http://127.0.0.1:8081/youtube.php?v=gjWylr09CSI
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nbvyzPk17KgZqTsYFCNWC1HgD-zJVwVW0XZQc2snCjD5Y=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",MARTEX
-http://127.0.0.1:8081/youtube.php?v=L1_hsvD1LpM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lRq785FgQyFUlXkR58_XcE1L6jXlp2V0k3uORsKEHZAEU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",TheHollywoodBob
-http://127.0.0.1:8081/youtube.php?v=IprYa_sb8BA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/1LekVKfgugpY6_nC0nDdHBxgBjlwElIBx8chGJ70Gxu6UQt-SoYg6DeipFfhUiySZaPlDND3Aw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Irina Ch. 熊井 いりな
-http://127.0.0.1:8081/youtube.php?v=umKr-oxpZy0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4CFN1EwBQSINw9PAtoKLreMqjRcgGjLXgEUP-UJ_XnTBbueIQT2EqtMlW5rG5o-29xkLlw3t=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Dewloren
-http://127.0.0.1:8081/youtube.php?v=7NIQ_17qC1Y
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/WAV45kCCEx86VkSd0w18GsKBT5Yb5jjqXR0EL_0prsVOxmO7IV8M5W2t-C8XxK8oMr3OZ8A2lIM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Halifax
-http://127.0.0.1:8081/youtube.php?v=IdjXlRKla_M
+http://127.0.0.1:8081/youtube.php?v=CYYAF0DVBqc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lr0EnecaVenaepy_SAoa7H40tF2jBOKpfs4zMdNYkfRtQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",GW爆兔
+http://127.0.0.1:8081/youtube.php?v=zGjuSogYVhU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/aZS5ooYtcxOPHknxZibP2YVvKyon9Sf2eKMAdXhLcORUiPuCTPrTi1ayDKujpkmd1AHFEFhyk3I=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",射破衛生紙
+http://127.0.0.1:8081/youtube.php?v=baAIvtMSAQk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nWN-3N-uLTGUAM4iiSpzF-PAgQzSChexmia7rfvnsB3z8=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",胖虎無敵Fat Tiger
+http://127.0.0.1:8081/youtube.php?v=eWrUOr38vtM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/XqOE6fP2xb1vlDIZFyeqhAnKXWsn_6ZXrCCSH-PveKGvxHwMVHr3g2ES-MgQ0XnXHWDV7F2i=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",自由之翼_AV玖優
+http://127.0.0.1:8081/youtube.php?v=VgJrO1kPYks
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kSZJJUMGEBC9JQttUOVEgrSrt4jMMKpdMeqU_8zjp__Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Whitegoat
+http://127.0.0.1:8081/youtube.php?v=Vfq-6NxQnBo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-NdYG6zxc1FGoUCCrdPT4mxHR4vxyCLVDTpPKovbiqSwXdJDyULomIYMG-HYp6aGIiIw7ry06A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",きらり☆ももんが
+http://127.0.0.1:8081/youtube.php?v=Aq7nR3qGK3Q
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/wd1RykBDZBIIuYlKFPWWI--1ldKygF2vCmvbTMDVpTsq_b1RNgdylnEPtxpG7_zpGWAEiPbz=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",MTV GTA RACE
+http://127.0.0.1:8081/youtube.php?v=A9rJk_qMhcY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7ly8ZG5LUnS_vdK9F16V79jq18pbUQEbQRb0BAJ_Fa-jD-Ih_cQXm88kGNnLzICI9MRfpQPwJg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Remain Secret
+http://127.0.0.1:8081/youtube.php?v=RY5-JHayTmY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Va8C52JABPi38Touh5b6Opowp7co8FHXb-QzIfVOFdeHEiijvdSsTUHQ9laEvAQz-H5H5P4L9Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Blazinary
+http://127.0.0.1:8081/youtube.php?v=tJDgueQ1Xmo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/pdLHVSTPXdxFwLF1o9DVt3baRhbHr8aMeCrnXfHyk17NfHEDqcMpFfsNVMsQ8lc9MYPTFCNY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Kanna Yanagi ch. 柳かんな
+http://127.0.0.1:8081/youtube.php?v=KFAJPG2kKnY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/mG1KGYaarGk732tH-qo2FP_9778d8mG-ipzLzXPPgk9NJZBrVreKFdjJH4Q2R2w9nUOJnOoJmA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",GUTX
+http://127.0.0.1:8081/youtube.php?v=neCCeN5pCng
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/QvXSTv8RqffsTxbS6H5ChV1BjKrPTB7BmWyaIOY_dzMDKaxQ51D_4SvpykFgXPuhLDSAdMS-7Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Enraged
+http://127.0.0.1:8081/youtube.php?v=WZSFnVflQI4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-LIOAjj3gUtj_3qlbQ9mhbhy7lyWWoSHx4ThiFjgx0d6Bd9hpTbDpJEGyqcd7USLtN3X3ZS7wg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",RJ37GamingHub
+http://127.0.0.1:8081/youtube.php?v=2dcv1JPcqNs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/kmEnxt4NV3ZunVJCmoxmrB2Otg6L_VCwv187U8Jl0pQuccwegK1nWDMtEcWtQkRc4xXwBeeaaig=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Akugaki Koa Ch. ChromaSHIFT
+http://127.0.0.1:8081/youtube.php?v=poR5_17dB_Q
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/jcLfdjcAM2jhDaT7qqOpbkpA8sjxdFP5-1azZpuP4oCg9YNC4kQGgLQT_m0Y5yrsbAP7wEs9Ww=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Peter KEKW
+http://127.0.0.1:8081/youtube.php?v=nXKb7MA9lkA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lFRQAAFGwKvQAUpaUyMIsIqG3adhOszp-REsnbhyCkQH0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Anthonyontv
+http://127.0.0.1:8081/youtube.php?v=x-V-0vRKkxw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/FcJ7fTdykZ56pd1EEhiMy5Y17XTZPCF-VkHJZk4u2HMlWBjfcezcuY1vBHBMo3_7Tzo4veALIM4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Koneko Ch. 蒼神こねこ
+http://127.0.0.1:8081/youtube.php?v=uDg-oCtkahA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/BeWhYoqrN6mCr7-kWuRcWYSzDFsErBpXrZRzCSePnZxGauwqhFqH9p0TWz5DvW6i0Py1NQZf=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",嘻希呦 ShiKi nzm Ch.
+http://127.0.0.1:8081/youtube.php?v=SOZ4ccYVoYQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7Z65j-bCJeXvmXaA-0qgIWL8mIn4KGFNj3G0cgh8-QQnXtLzL6rOJz3Z-6nlcyAiqnWI-2C51G0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",啊毛Amo_TW
+http://127.0.0.1:8081/youtube.php?v=2t2-8KtXLgQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SwFAvi1Mka8MZtTBsT5Hvn2Dhhsmt_c1ycdQC8PEr31B6rkFuiZD-n-AZsWDdRLKDaIw83yvMXc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",雪咲ゆうか / Yuuka Yukisaki
+http://127.0.0.1:8081/youtube.php?v=TrK1539E3R0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/AXx4Vhc25ieRpumhMCjd8QUiLZHK8gfL8ySGClFasTgrPp8gJ79-OVcxWrHLAumO75rem2X0yA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",坂本こん / Sakamoto Kon
+http://127.0.0.1:8081/youtube.php?v=pDHfsYYp8Fw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/T0f-f-NwqwXxalpujZRERNaK9g1nsXAbdGSatyyIHIklgRDZP-d2Sx5Ipk5N-BktoWGWwdGDIhs=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",仁斗_nito
+http://127.0.0.1:8081/youtube.php?v=Qr3SeeoF0wQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/tgKdhVL6lpgMmQ4DBwJb4fDBKkUiS_0muzDGQ8-GeRAsZ-5cQu7EKuydktJEwbMS1LQsK1OxER4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Guns, Nerds, and Steel
+http://127.0.0.1:8081/youtube.php?v=kCPrb7-l22Q
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/425WHuf3FdcnBXy2eTNfRRsOBI5kFMrjvFZN7IViiXY4cQ4C-BSO8Xgjli89PUfVFRMgc5qt=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",SenseiTenacity
+http://127.0.0.1:8081/youtube.php?v=mXYBZPw5tzQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/U0iDGHQ5oRV2_LeGhPFIlwhsJOqxR2FJIuXx8NxRk9wjNjnUmN0be7mW7rOy4mO4RnLsN7NdOg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Redshell Reacts
+http://127.0.0.1:8081/youtube.php?v=l0T1983Ie1s
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/8ZokT5t3ECHvUw793yF5GeDvRwNEWmAPZ-pdJsyVyGsLwyyGwohRnWxSTMoH1acXrxZORBRAXpo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",WhoAmI Jr. Gaming
+http://127.0.0.1:8081/youtube.php?v=7G9qpQyjBV8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Bq7qCI_iFfZ0zvH9bNSqwQOPIgarkvXYPKhaS_oarkBxYbqBStx30jNg9tilxs6EgHl29Gx-=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",DRIAN
+http://127.0.0.1:8081/youtube.php?v=nDDgewPSiso
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/x0Kc3YyHDVFieFwQ1irJMDaSU_w2QEJn1rweDUuKkSDzFCjeYz4Z12z8CfBGvVGXC_dCoz9n=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",SavixPlaylist
+http://127.0.0.1:8081/youtube.php?v=rIOLaW8cqUI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/xT1i1xe6RcunXY_nUgxXG8PGShA9JIqUXKZb6HPzEG-DH1XI1sEKznzTp9m7WcmKPGmcx49zjw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",XTheFarmerX
+http://127.0.0.1:8081/youtube.php?v=WLkkzlnCSsE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VQ15PhHPJ-n94LebLtYstb89fwEztV3jK8miGaLUNRVeJr_MDl3gO9K6OXbYgECaPNEk9ZxR4Oo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",lyr1c
+http://127.0.0.1:8081/youtube.php?v=C1bCbMcj1xE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/h8mp1BxPpOk0LQC_uc4oD-Pedgkq4_QugTb3hffJKvJG_8j8-UFRGQ1f1Dsg1Hp-IeGyYY3x3g=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",sKreC
+http://127.0.0.1:8081/youtube.php?v=rg-os3erVfs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/3zyiqnlxtIFUBB-vT-E_QLVy_NpD7HkM8CLZj_QDUR6Fvhgs_-z2rg1alzaslRjAjiyX7PgtqrE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Mr. Fruit
+http://127.0.0.1:8081/youtube.php?v=42JTmWqHiv8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qexj8QYt8NfTWqgq-rvTZr3vI6mA-VFkEJHenBwFaTH1NSrhBiYdrjCnVlH4PDLsKgXNgu-cmA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",FrodanTV
+http://127.0.0.1:8081/youtube.php?v=TlfI5LI8WS4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Qw2nfyfHeRtuhoRWPoy040CldVhfnYhlzLBNIHFCgz8rHtc6t7Dj2VxUnV-HKyX3HZKsQBcSnQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",RA2 World Series
+http://127.0.0.1:8081/youtube.php?v=hnGlwr1ETIk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2Xa14fDdiB1x4frg3xsYDTpPdmf33HgRT1XvcQtQb9KylrrTIkNqwUV51XjeFYzEJtNK1Ws3AQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",PocketMads
+http://127.0.0.1:8081/youtube.php?v=FnCyqfJnUeE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_qOTgNWhumL1SL8d-6y5GFzTyYfMlXbz4pM09VwXGnjU-FjshdVJNKkM1lVmlY8um5aytxUBUQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",DubsteP / ダブステップ【IZIGENIA】
+http://127.0.0.1:8081/youtube.php?v=JhfBN39eGVQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/r8weXricjI8VemMy912JRuklQdV79ZCQTunRwwqp0jwbRCCNs-d1CusILjWGFGzFZCSzJZmC9A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Tuffington
+http://127.0.0.1:8081/youtube.php?v=5GyGPDVnjNE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/yYpNtthZ05E5h_HZV9LUh3NxSikgKXuK_MCLqLcAlelNQV-gOcVYA46aT4ePQsmaJJhMn0CRYvY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",MembTV
+http://127.0.0.1:8081/youtube.php?v=tcj51qaq5Ig
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/GZSC-ii-orlXJPbK04-a7oGQlytDuGEB8DlZerqpPQBvqEpo1bID9qRiZq-KjPBv7i3_zyd7_pM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BeterBabbit
+http://127.0.0.1:8081/youtube.php?v=JXJKD0p10_M
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/JdeFzaxmJX26_66GGpfKgCS1ipYW9SBGqRQpyPFVeDCfpVxcA4Q1vV5CVbM28IW_TKMo2RwTRQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Quoppp
+http://127.0.0.1:8081/youtube.php?v=Y0626EiUwyE
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/fBE1GjaX68PSFtYCU257JB6TjWk2r6uBetaUzPsBvxMyKUQ5lZBymeYaXuX2nrEaW-FWMv11Vw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Namiji Freesia Ch. ナミジ・フリージア【novamore】
-http://127.0.0.1:8081/youtube.php?v=4SoGDYyUM-U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/qUnxglhgD9HcQcZ4MN9Z4R3OByQ8t93OMnxc4KByphzRNjCu0tif88yPUDYPYsYvIb7SBvqJbBk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Jazggz
-http://127.0.0.1:8081/youtube.php?v=jojHUMuGXuQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lD40fTNeQcN5LMSUZ0S7Jy9TFd11bDC1bex2XI-Z6qoJonBQ7lES0LJI-dC8owJo4uMRnNep=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",[CCG] Circus Circle Games
-http://127.0.0.1:8081/youtube.php?v=j2z0o4lYu6w
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/i1P7Ueyyx-zAS1jopN3ThbTsP_NdwpsqX0HXGohWZEr79gdMiqQuB2mB9qejXZgFe5NAnmtN=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",켁스타 | 와일드 리프트 | Wild Rift
-http://127.0.0.1:8081/youtube.php?v=2Xwo0Y03A9Y
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_m189n0GqRYpkMX440JQmYSzzdxbsk_it9v2avKLx9OsUo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",BaeGum
-http://127.0.0.1:8081/youtube.php?v=YFIuZ1H_CKM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/B06oCYv0SAiv497qJcfvascS410INW23I6FeIKe_yD21Sd-crVQAdk7y9efxZSDvDr-eqyVzsFQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Ragnarson70
-http://127.0.0.1:8081/youtube.php?v=ddKsdswy0JQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_l5JIogq32uo-gY86Y0i0SMAdPTPbGEfPumR-GT2vpGqYE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",嫩切雞肉
-http://127.0.0.1:8081/youtube.php?v=b6vBIqivff8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mr6r1aVRJep79Xf-uOKj2IxBbKRPEiRZX1d4dLVlkKkPk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",伯顏
-http://127.0.0.1:8081/youtube.php?v=UEiQ4kard3M
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2NWirboHME6Op4OEputZa3WFnm-HTgUYSGUzLktB-s28q9XJfhV4T30KmaNs7blBScuatuIQqVk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",PATRICK樂與怒 Patrick Rock'n Roll
-http://127.0.0.1:8081/youtube.php?v=ed2ASqzoaQU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kb0uIN3BgTYH1_hKDDKb3I3fI_tE_XzT2rryMCev6doeE=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",RailbirdsTV
-http://127.0.0.1:8081/youtube.php?v=gHiK-ZsQP4E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Xlj6UU-v5T1CQ-HmXrQD7KN25oGzI0GeU945vZP6iCC78k8FDB_Q-wdthhqB6yXOzt6JZBRw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",丹尼斯 為利講波 Dennis kick-off
-http://127.0.0.1:8081/youtube.php?v=KdRVf1touIc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4SjTmynxBVI_bm-F3EpxcubLeo6r5uZP-8tje8iRerBjhwNO6g3mPWJAUTl7S0jBxtk2kFTkzw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",GOTJISIRI CH
-http://127.0.0.1:8081/youtube.php?v=K-rNDBSxzts
+http://127.0.0.1:8081/youtube.php?v=1QOGERWmU8M
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kQhEzdyzXr4Y9GkVO0Q0-40dr1ShlDQ2Kgbk8jWumL3Ps=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Arkaviun
+http://127.0.0.1:8081/youtube.php?v=jS1qWDan9fI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/w0MBp-ZXJVprmGQQk5YZlCYS7lb8KXf868YzPfrvauYBxF8EFDs-Fsf51luv2cP8wo5r62SJww=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",OnKamii
+http://127.0.0.1:8081/youtube.php?v=TBVUOa6cLDo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/RkvnLdXfIPmbsTVbNHgalcZ6S4H6U0uC8HwfoWUxMnFBlyiINYBCqNzibuVE6uxcoH-UO5x7E4E=s68-c-k-c0x00ffffff-no-rj" group-title="youtube遊戲直播",Hydramist TV
+http://127.0.0.1:8081/youtube.php?v=kII_2Kqbrag
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lXZE6_CkhUQTzd28yrDgzpX7cI4y32ns9FaQzXgwfZsA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Matchroom Multi Sport
+http://127.0.0.1:8081/youtube.php?v=vRQYrC2BtE4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/yeUQf3hlLBHgQST5CSoYlgYjPQrqG_UusKF4JwFc1PVpzUtqfmzyMulqLdxZ44CJziJcjybKXQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",قناة حنان لتعليم التجويد
+http://127.0.0.1:8081/youtube.php?v=RJeB5ZbVsCg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-PoYk0uXqoUOZ4Hqm1cOhzjkWLBxHH5OhoRByKiwtEAov5o-F0LN1C1Jpba-Mhzdk7xkp8iQlw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE SPORTS LIVE
+http://127.0.0.1:8081/youtube.php?v=zSgqNhV_k7k
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/EHUwpagBmnzzWNRc1macnHEi1p9YZdYFR0X4gqUVDVzUbCftGTnrlSubs8bw1Le0cfOuxiJKuw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",College Sports Live
+http://127.0.0.1:8081/youtube.php?v=shW4IzpkTmc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NiX5PqtuZc2aWdyJmNhNTTbK-04egIqYBdI__S1oJSPlBH-9JoaxqBHTW0wdeDI2ylVOpmFasF4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",القريفاني | Elqourifany
+http://127.0.0.1:8081/youtube.php?v=e0wIfJOgArw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VSF2IAor9vW26u6CPjonmYcWDza2QJ-SIlyY0dRYDsx8Hb5NYOdyNkdbFPGGu655gogslupmJA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FC Barcelona
+http://127.0.0.1:8081/youtube.php?v=sg98mOtvosI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/l22GlifoTRsDP7CsuG2vFjO1ukSFi57MLwrZqJwxBEFBb8snvLxqVNNXE5jZPnrrA68xJwTARxM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",CenCalBowling
+http://127.0.0.1:8081/youtube.php?v=tZkTeHOA3Do
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/L-0RRfCEJcgXo4GsFt9XwljLTAO9gkvG-ro9WoMqF12vc87e_gahspxR0caRphwdl0V_WZIUcA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",อ้นดูบอล
+http://127.0.0.1:8081/youtube.php?v=hl8y5eh1kkg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Rmjrij_motN6q-_f4AxTofv3g7iG6zgkNQ8SekoGAlB6ucb0eObdZMxc6lgzPxD6S8w_idq0Hg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",مطبخ أم كريم
+http://127.0.0.1:8081/youtube.php?v=-vc_5lfoF28
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NiX5PqtuZc2aWdyJmNhNTTbK-04egIqYBdI__S1oJSPlBH-9JoaxqBHTW0wdeDI2ylVOpmFasF4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",القريفاني | Elqourifany
+http://127.0.0.1:8081/youtube.php?v=89hOnplovgc
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NHTvS5mMYQUe106eOgYz8ZWKeIXfKU72sME_xtg-PgZmRzLALXwxeusKLRdIjhSfN4jTpWj5yw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",The New York Racing Association
-http://127.0.0.1:8081/youtube.php?v=bMQmkjJZ3Sw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/alHFAQkn27sZlNInAgTfydtOIcuf-YdE8M8_8j1_FnjmiWZzEku3Hr9lqGRJFrnanU0rul0cqY4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",talkSPORT Darts
-http://127.0.0.1:8081/youtube.php?v=juDnExkc9aQ
+http://127.0.0.1:8081/youtube.php?v=KGDfRo0etRg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NiX5PqtuZc2aWdyJmNhNTTbK-04egIqYBdI__S1oJSPlBH-9JoaxqBHTW0wdeDI2ylVOpmFasF4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",القريفاني | Elqourifany
+http://127.0.0.1:8081/youtube.php?v=bant9wf-AC8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/AZRMd3lMG-ZTR_fdcRfjhLUI4vlPhvgktnB-yYCMvpkN2Jhj_Wa3Wq1MEb_9-q_TtnzYk3IlVA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Markaroni
+http://127.0.0.1:8081/youtube.php?v=KCHTKXEWZ5Y
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4FJKoMx3xUSIgGkCfvDhAHMIJsP1eygVGhEBxM_KGZRliN7WocKN9ozMvfg5Kdk7w1idd8ms=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Soso family
+http://127.0.0.1:8081/youtube.php?v=u1TyXAvdHf8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ZeQ7P4BeEOaBR_Xl9EuQ4i3aO5id_h4Acaqb9I5RJ8ANPlPARniqXVu9iXXjOJgvyaaEYiiSsQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Kyiv Institute of Rehabilitation
+http://127.0.0.1:8081/youtube.php?v=83tmVpaNflE
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/H0bpnQrANj6eGO3vBHSosLj47ZG9yl7FVLCJDvG0aCW7LLak-t3fyAKjZywrSIVN6UEu1rWGyg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Football Nation
-http://127.0.0.1:8081/youtube.php?v=XzzNDA2_Zuc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/KzswDvSkoRE0813Nppt0Cpe7f4QCTzUAtu11xEncTcqrKO_EiXdlErM_Pi4CZUO5OQe76i_2Gg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",DNA Bowling Shenanigans 
-http://127.0.0.1:8081/youtube.php?v=FJjXbCoz8v8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/shUJ5BkwuD6L1hvJYkyVVybLlZK-gQrm6ptUbDoe4vcvuNw33BVxF7qLYVveNzB5w00NAZbCNw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",JUSTJOE FOOTBALL SHOW
-http://127.0.0.1:8081/youtube.php?v=3Q8AbvP0gOo
+http://127.0.0.1:8081/youtube.php?v=KKVrL8KtyRk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NiX5PqtuZc2aWdyJmNhNTTbK-04egIqYBdI__S1oJSPlBH-9JoaxqBHTW0wdeDI2ylVOpmFasF4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",القريفاني | Elqourifany
+http://127.0.0.1:8081/youtube.php?v=tfC4d-DuvJ4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_muzDjR0hfGdlXBS-2A8NfR-Q9e-PO96K-gxrm2i1jSStI7=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",WWE
 http://127.0.0.1:8081/youtube.php?v=uLHoWzJemyk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/izEF52ReC_4Vl0DN2-Uf_IjK3MhqtJXB5_RYlndN50QibuMkMwO5hMObcBk4YJ0o-FIGCSYp=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Double Kiss Pool Hall & Sports Lounge Pattaya
-http://127.0.0.1:8081/youtube.php?v=pnc4lL0cyc0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/eTWxLlvAxpT-oOUJC0fVHI5vfrNaqsFUBxCq56q9FLbeqs6cv8jdeZTaoVLoy26e0boi2tVgeQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ZIWGOAL EX
-http://127.0.0.1:8081/youtube.php?v=tQPM8OIYxEo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/L-0RRfCEJcgXo4GsFt9XwljLTAO9gkvG-ro9WoMqF12vc87e_gahspxR0caRphwdl0V_WZIUcA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",อ้นดูบอล
-http://127.0.0.1:8081/youtube.php?v=tRRD-KiP_qE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/YEdjzCiAD0RVlfY3LenXAD7S316C2hVKq3UsMt8FNUIi45n9bRirf6j1gLM0oo6UAciMPUEMkw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",지해수
-http://127.0.0.1:8081/youtube.php?v=RBc-lT3OVYs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7cnBdQr6D7UxzeedL4PUBScmLr4rEOaqT7Ws22guceBvWAd-3VSlD1md6TsacwYk6_H9MLf4kw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",家サカch【サッカー同時視聴】
-http://127.0.0.1:8081/youtube.php?v=98m1INARbEc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/AWVqTOQaGw4Y7tJwK18gQCZBtYTTkr1ola1-EEA2boCIiH5nlMEg4E5w29BcckDprAIfkrL6=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Football Carnage
+http://127.0.0.1:8081/youtube.php?v=sC8FXSB7Ei4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/5UmN8vEocBnRC0AX6RZZST-iKB5ndEMyPBXu7fzdzjkrqYRKJEs0W_6cpUzrF1aUEJ3_YqOafg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Boxing Noise
+http://127.0.0.1:8081/youtube.php?v=0Pdv6iMt0Wg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/O1Z4Onhuo5Cpawan_MWhQ-ypa8qAKMzWWjJhqsBD1Gfs_n0kkFJGnORL3m__AeJtMgSfHDm7-A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FloRacing
+http://127.0.0.1:8081/youtube.php?v=YA1ruaeoZZY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SF1lliGUQR9YSfNJFB4r71Kp7ZGWHBRUl1HP8qiVOntPVz3Be6ofFdYgQOrpe_vIeYCEbupCDQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ออ หลังเกมส์ 
+http://127.0.0.1:8081/youtube.php?v=r31rWnF43ds
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/q_xwTVUQP9Jp84NUUyhdYCJT_nC7APIF_Y_oNYFhBiQuKam6h0L8l5MHRYJL54BUG4oS5vxa=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Tampa Bay Downs
-http://127.0.0.1:8081/youtube.php?v=6P5HrJUENHo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/X9XooIVpCGIqKNs_9SOKmeDIwanIv9X7Ra1nck8pHygI6i7o_H7GDaLAAGN3mE9Y7vY48X7a=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",光りりあ【Riria Hikari Ch】
-http://127.0.0.1:8081/youtube.php?v=CzROGjqz7fw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/57APzKfORksgAhIM9cbwT3YqRSPasV-19m67ujOcDlmIkgLSKD9b1SS0lVDe14sftvJBgJv4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",สปอร์ตเต็มเหนี่ยว
-http://127.0.0.1:8081/youtube.php?v=1iwMc7nH2Xo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/a3CGLewDyw6mOqqIyg0te7fgy1dzpP080tttILEW3neCHDLTw6zdJZkcGQiq0JqyFOGhr1CzBg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Sports Updates By Anupam
-http://127.0.0.1:8081/youtube.php?v=UJRF1MPGKy4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VUidhFs-DlaVkPgJSXcT8JVlkhwdtLoQPoLZbPf46BFKsJJx4QWgGHPZGkau7lsvMxhgJPF-=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ROCK SIMULATION
-http://127.0.0.1:8081/youtube.php?v=cSX-r6ivSB4
+http://127.0.0.1:8081/youtube.php?v=pIeJuoo3bLI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_bwfecM3S-amDTkLHpH_qB0j2Lfqda-c3Bj5PvpCSePPxiTDtrsAtjzwYdnObsNSlicpuNytEj8=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Sokal photography
+http://127.0.0.1:8081/youtube.php?v=I1tpHJUedHc
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/gJ5U1xHgwn054K10tyEkF2i7hQKSHBFGcQNZipEKEzlbnkmqB75eSWGObzxBdU2g6_1cfr5K=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",テレ東卓球チャンネル
 http://127.0.0.1:8081/youtube.php?v=wcZlZKV2gbo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lhi_axY7F6hB01MxvaSNnwcAGJYQJt7WzpXFSrAU0nZ5UUq0Wsgq3tpX3yrS8mVcM9F-yO77fw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Banheiristas
-http://127.0.0.1:8081/youtube.php?v=Y47edjjVCRQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/eyCF_skJ2YwDU0ouNRr4gyQ2NaadPOF7fjAk_wf7hkeaS0vZxpOFGPENh7yaMA9x5va7U7Bofjo=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE FOOTBALL
-http://127.0.0.1:8081/youtube.php?v=st0_vQwr5aU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-PoYk0uXqoUOZ4Hqm1cOhzjkWLBxHH5OhoRByKiwtEAov5o-F0LN1C1Jpba-Mhzdk7xkp8iQlw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE SPORTS LIVE
+http://127.0.0.1:8081/youtube.php?v=VWpWZoZBJ0A
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-PoYk0uXqoUOZ4Hqm1cOhzjkWLBxHH5OhoRByKiwtEAov5o-F0LN1C1Jpba-Mhzdk7xkp8iQlw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE SPORTS LIVE
+http://127.0.0.1:8081/youtube.php?v=fAzuJ02FUm0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kNQdNqRizW6h6oD33y7QJ2VXKja4sqBPXu3iBEYaWB2QY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",MTV Lebanon
+http://127.0.0.1:8081/youtube.php?v=FgHKwlmHEO4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/0S88SphL8R8Gk6oo7tvOKJn0MlRJz2E7wHYUSzqU9RaucQbXVAJyXAM_Qs-5OhFTdlXLxhJIfw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Barça Hoy
+http://127.0.0.1:8081/youtube.php?v=pWj_1fDexTE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/1jxaHxZeE4bS01S1wGdRpkR_4vPpvstqTPUoViCqZ5W6jO7HF0eBR_nkBjzGCAy65fO-sggX=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Gerard Romero
+http://127.0.0.1:8081/youtube.php?v=3sZH8hL3eeA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/dAIciG5vPCl7A2wlnC8LOovBEnrMmCWcMGCU0xD44Agzpfy-_3OupaRUi6xuGkuS3cYN-Jwc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",PallaCampanile
+http://127.0.0.1:8081/youtube.php?v=vocqayHGC9k
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/cu2wYIiYNE6RjGSxxqRjpUMzslwmcn3wmrztrmJqVEBI05_Lb1vxaBiZbRck7MNd1bbwGE_9mQw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",LIVE SPORTEK 2
+http://127.0.0.1:8081/youtube.php?v=jfyuh3ZHKGc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7cnBdQr6D7UxzeedL4PUBScmLr4rEOaqT7Ws22guceBvWAd-3VSlD1md6TsacwYk6_H9MLf4kw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",家サカch【サッカー同時視聴】
+http://127.0.0.1:8081/youtube.php?v=5iRlj1ZSGlU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lGrAU6gYXQSA-vT9U_F6dUj50S31YQfAP0ZzxpBCo9YJyqCHs4Xmpqrytf1E3ai0NiugEh8nqA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Online Darts 
+http://127.0.0.1:8081/youtube.php?v=23PVrK9Yqno
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/a3CGLewDyw6mOqqIyg0te7fgy1dzpP080tttILEW3neCHDLTw6zdJZkcGQiq0JqyFOGhr1CzBg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Sports Updates By Anupam
+http://127.0.0.1:8081/youtube.php?v=VfVmst0uy_o
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ZvdsfeYl_U-N1ECyfqJPWYYswIc9eHE6sVd2qP5sPq7cq0hm401BE_H6RYlju3V1juC9p_Cl=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Arryadia TV
+http://127.0.0.1:8081/youtube.php?v=AaavtCLo77k
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/O1Ki7n9O0s2YHJV76kNRfAEKmMpg9WnlkR89n-jlKPj9udtd0102bxYdQsqsAA62jwW5HGYwb7s=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE FOOTBALL NOW
+http://127.0.0.1:8081/youtube.php?v=mYhgEfj_WKA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/X6e3-bG39TULOVL5zmAUQqZxgsHtKbNodUPA0JK6ZuoOFgUcQDQmNy6j4dsbcbCa-y_wzuly=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE FOOTBALL NOW
+http://127.0.0.1:8081/youtube.php?v=j3Hu0YrN7OA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/2IKPn2lIBuf_HktHRerc_SV_8ZaMu-2NEbai13L5PXQyjH_Rr7ykCg38yWJkTha2xxYRqlPR=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",College Sports Live
+http://127.0.0.1:8081/youtube.php?v=O1RwR-mnpXc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/EHUwpagBmnzzWNRc1macnHEi1p9YZdYFR0X4gqUVDVzUbCftGTnrlSubs8bw1Le0cfOuxiJKuw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",College Sports Live
+http://127.0.0.1:8081/youtube.php?v=F0-jdTfNbDk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/EHUwpagBmnzzWNRc1macnHEi1p9YZdYFR0X4gqUVDVzUbCftGTnrlSubs8bw1Le0cfOuxiJKuw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",College Sports Live
+http://127.0.0.1:8081/youtube.php?v=vRS11dm4w-Y
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/X6e3-bG39TULOVL5zmAUQqZxgsHtKbNodUPA0JK6ZuoOFgUcQDQmNy6j4dsbcbCa-y_wzuly=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE FOOTBALL NOW
+http://127.0.0.1:8081/youtube.php?v=f71cwELBdIQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/O1Ki7n9O0s2YHJV76kNRfAEKmMpg9WnlkR89n-jlKPj9udtd0102bxYdQsqsAA62jwW5HGYwb7s=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COLLEGE FOOTBALL NOW
+http://127.0.0.1:8081/youtube.php?v=L6Nk_1LUZcA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/C1HZ8sx0CW7GEtEQ-rhiJuR-5LFvGPNG4p3NYBs42YQdsSvuUPmNZFRmjBqLQ85wG-cmY1_Ee1o=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",SNRTnews
+http://127.0.0.1:8081/youtube.php?v=sdWLmgayPAA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TImr7vOE9Rd6LPjbIzuGbw0NvCbjjGb16FuUIR40ytpIWynoDPXM7lBnQVtheQp2N6PtBwlwo9A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",L' immigré parisien
+http://127.0.0.1:8081/youtube.php?v=xPWkYMPJ2nA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/VUXHb4ZCQ0ZcL6ncr1thzV7m5IGtcpuPdpMzHT61W1nOHqov2O8sY0pi-6orSeUH4w_17CxD=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Chiringuito Inside
+http://127.0.0.1:8081/youtube.php?v=xZCblBjHk8U
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Z8OecJOtA___wSHPuJcnlbog5bBeY3UPfTy-4ct7CDGSi-LujA_OwdR6QjIj2dDYBqh3cYXL=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Deportes Al Taco
+http://127.0.0.1:8081/youtube.php?v=SHqi6xcZarE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/CpQv9Sc4vwqXTV4rq1N7Tf4R-KJE2gBGwbqnQ_GuBoCN58HcTIZg6BvLi8w8WTOtslV1VlG6=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ከታሪክ ማህተም KETARIK MAHTEM
+http://127.0.0.1:8081/youtube.php?v=mr8Pest6qeY
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/p7avzq1w85McV6wMT7nhiokEWl7-fOCrplXvl7t6EMydcAJGe2suvAT8XqGdKZo3dORLT82YdQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Bülent USLU
-http://127.0.0.1:8081/youtube.php?v=VVdG1q6BNA8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/fOqBcGEQLOZ3VT7YCrC7YkbOI3fVR0AHgDrA2DwOvjyIBXECTNuFEyV0A1YQM1SY22dYNo0EWg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Elheddaf TV Compte
-http://127.0.0.1:8081/youtube.php?v=K0rLOHD3aGA
+http://127.0.0.1:8081/youtube.php?v=4A_EcRMg0zE
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/wi052Yd6t640EPB5laf15T405rBTQWdZjrq6-Sxh7lrsUSqqoa5EA4nQJqdGzvWro4cYvx28nWU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Caymanas Park Jamaica
+http://127.0.0.1:8081/youtube.php?v=A-tKxtH29Q0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/yeUQf3hlLBHgQST5CSoYlgYjPQrqG_UusKF4JwFc1PVpzUtqfmzyMulqLdxZ44CJziJcjybKXQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",قناة حنان لتعليم التجويد
+http://127.0.0.1:8081/youtube.php?v=-n5HgV7DwZM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/9CZtAAZlawN-3ToicNOOCciYWkEjN6-OpCa7Cc2B3ix9bCxJcvlzXA4cq_lEUEIhzm_U3_ZbkbA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Cábala Futbolera
+http://127.0.0.1:8081/youtube.php?v=irkDn66iWTs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/tsTCxEBrIBQTlD0DVIV3gc_cB8jANu79ZuB9pKoetKD8i9ZLqIjjDsj06MSv1ocmwki6lmC3=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Carrusel Deportivo
+http://127.0.0.1:8081/youtube.php?v=f8YP6YihZ_A
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nj6ddWu2P93p9E-HqY_kPd-hbH0FxlycbL0tmzVUW_URY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Zona FUT
+http://127.0.0.1:8081/youtube.php?v=xl2VGcEgYmI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/g7x0_BSnQN_yVTm1WvyVSvGPa0zvwAZvHmkgjvpYiAZhDdcUqNr7E2JCBV4eDgvgfxyd7gqaUwA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",TV JESUS LIMA
+http://127.0.0.1:8081/youtube.php?v=lN57Ss1yYOw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4FJKoMx3xUSIgGkCfvDhAHMIJsP1eygVGhEBxM_KGZRliN7WocKN9ozMvfg5Kdk7w1idd8ms=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Soso family
+http://127.0.0.1:8081/youtube.php?v=XGXR0PspZx0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Rmjrij_motN6q-_f4AxTofv3g7iG6zgkNQ8SekoGAlB6ucb0eObdZMxc6lgzPxD6S8w_idq0Hg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",مطبخ أم كريم
+http://127.0.0.1:8081/youtube.php?v=JWunkjHcDmo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/6HjoD2gBrhE-dzCohnj0U2yv4GMNC21EjQHR_3NXLyvq35ceXEXCxSX4sYn4WG1SzdD5R-Mp=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Rıdvan Aksu
+http://127.0.0.1:8081/youtube.php?v=H0aUsBbf8aw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/F46He-L2lKBefAr0IIF4lU-YuVV73MNRxLQUwPc_3rVfkIPTByhhCJ9NrWYGOjx1VpNQryPBPg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Talk Football HD
+http://127.0.0.1:8081/youtube.php?v=LgkVan_VLR8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-BAWzIWyvVpzrzV2h6gS_vMoi2Bw_m3nBfKEZZSgylO492TkzO9WmauJGd2Sa6aWwuEs9TSO6g=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",La Secta Deportiva
+http://127.0.0.1:8081/youtube.php?v=JMflu2yKwa8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/QR0i0x0yo6I0QVnVtoHY8f4gGGxMcnbQRR3uoCcsGNkrdN6_Kcz_ivilsVvekvc56aFwG1S3qQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Hipódromo Camarero
-http://127.0.0.1:8081/youtube.php?v=1_n-GDVTi3E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/CXoLwkpNguzxcX5OIam-wWTV_Q1iWzbkR1j2dH644f-9cXeO2Fq4QmO-A7FCh6Xg7C1WvP4Rcw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Gazeta Esportiva
-http://127.0.0.1:8081/youtube.php?v=gBklealxhKE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/gWQ8o4qOPMbMPD0lBHXp2TxmhmEzIETvWnFXCf4uUMhBXhHNd6vtmvX6sab_JZU8VOPLZvFSig=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Braves Country Radio
-http://127.0.0.1:8081/youtube.php?v=8KXcHPDJAR4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/mECavVNoh2tn4Lku7JyVIN_RnW4-s2z5rEXWo41MVHmGjqUuJChPB0L2JYbHDZg5YL21OcId=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",UFC
-http://127.0.0.1:8081/youtube.php?v=bUdvjTlzaaY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_krSAGrXT938zsMLmQ3AHfrFZKlFy848RirenLFPPjwXA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",MotorManiaTV
-http://127.0.0.1:8081/youtube.php?v=Uk4KAveVBw0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/4gI0KAmcf-xt19tIOC3GzTYj1XX1xHFbQ5rB3md3roM-pGrNf_cHNjUe9SlYjZRuPS5hlwD1Pw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Mustafa Karataş
-http://127.0.0.1:8081/youtube.php?v=LchyFAzg_UI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mzluZQGtATX_oY15T_xdOV3l1e4jK-tumBXQhAgBOS9Lk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Iowa Hawkeyes
-http://127.0.0.1:8081/youtube.php?v=NLA633izTG8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ouG_3oLN-d5Lmp36QLvzvgJ-Xgl8b8w3HwJkghrM3c5f1sb8qkmVuUEWrTbOeuD9KAGbMZVbsyY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",MATCHDAY
-http://127.0.0.1:8081/youtube.php?v=sS02ej0YkB8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mRVIRsLM0DkJCLIRxlG-jE75N28DQiLv6O1cW3ymq-3us=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",شاهد لتعرف
-http://127.0.0.1:8081/youtube.php?v=2KOo82P0wo4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/tasR9vfjSMR5mThKvr1IG4TCmBBaaJrzPGYn3UZzTuimB_EiOF7hh6isIetf01DQHdvU6D9XAQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Pac-12
-http://127.0.0.1:8081/youtube.php?v=4jYUbiAN4ro
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/CpszQZValI_VvlAfx180f7ZTljEe3gjyW_P4I5Pf9z4bxr0458Qm1RgGCCElRQ1uhtl75sWjYQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Lutte TV
-http://127.0.0.1:8081/youtube.php?v=xV3IVjuYPCQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SPPCx7MxrSOtxsbkJqlQ794X3q-kFihOxTt9Qi0xO6zTH9eO0Jj1piymlDhTVSGdqFrNjHjbs8Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",O'SONINKARA TV
-http://127.0.0.1:8081/youtube.php?v=fxYtDJahTuM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zgTtu7v81OZRBTXxhyFQGYPXruHdH1JjM9Fpmev3KYPuSgXYQ8ixoZLUntwWJ_fsCyBb4RJW=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",A Spor
-http://127.0.0.1:8081/youtube.php?v=KlRFryP5Xwo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/v9hP5SBMzCWQ4h7KOkpjExQdfmIOHSMJmjGNJHNDZSeiMxFZPOx3ZCa0YmN_gh8cCzVRgMZ_bFk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Match Live Sports TV
-http://127.0.0.1:8081/youtube.php?v=HMmtHhRBrlM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/K0CzAGGNY0OtW5A8T5yFqISfSzB8sxTd1KLhSh_11nmbNNtFKAauNbAgUxzR9hGzhySzG50v=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Sports Lounge
-http://127.0.0.1:8081/youtube.php?v=nxKbtgRv_pU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/RRt8zc-xCyyHFd3OZP_DfuCngqGTg1OlTXFmKe9gEe74xGvWWfjyB9imMGbD6oa4mHmVfWOW5w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Western Hockey League
-http://127.0.0.1:8081/youtube.php?v=Zz29hv-IWX0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TtoaWvPHqiBgbYn-vVhDw1QKQwGwn23R9OyNBAlU4IWG8UnU6wWXq665b8GqTdR-HnovhwOhpmw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Itatiaia Esporte
-http://127.0.0.1:8081/youtube.php?v=HivyHCRxuzY
+http://127.0.0.1:8081/youtube.php?v=wse7O560u3A
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ae3gLNXsg4u3eHHPwsYBqVU8EDP-7Iiu9IiyW1hJN3rLA5t8CtrMgTyh6nwQw71D2K5GpacuvA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Tiempo de Juego COPE
+http://127.0.0.1:8081/youtube.php?v=q9RjIRWrM4Q
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TI8NOM39JnbGw-nOVBqeFBZ0REODXyLCu8HDNHf8rwAhlrw8UTcGbf3F1SKktf7kmq5jVTEV=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Ermi1621
+http://127.0.0.1:8081/youtube.php?v=cAwkF6lqQjM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nAZ51Gos4AJ9rztgY-rDDiSE9YR34qffypxb4lMCiUl7Y=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Hipódromo V Centenario Oficial
+http://127.0.0.1:8081/youtube.php?v=1ed-HW6F6Ps
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_n5LbvYEcMgGnBmBhZeVKfxxSd5zePnEfXfkzwgFTSk8U0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",JKCLife
+http://127.0.0.1:8081/youtube.php?v=XP4Fy1shkL4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/EYV3TMRXovLlCkAjPiq_t9BfPx_FdjjyLZQvPhbcJQPlE2Ca1qepA3W8mPjh7oYnDYa9TUd-YQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Rinaldo Morelli
+http://127.0.0.1:8081/youtube.php?v=3trs7dO_xPc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lPpBciGK_MqzksMzftddNZmTDpap8M_hArwjI3kyY7wk27S1pEHJuYDit-xSJkFFKPev8-EhF1Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Ertem Şener
+http://127.0.0.1:8081/youtube.php?v=58JvhJtya1w
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/1vzW_fqe3LozON3CqWeiQYw1qkGW8q2QSIfu6IqtNOUkFgO6Roo399StGLrV29QoMdO-aW6p5EM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ARRANCA TV
-http://127.0.0.1:8081/youtube.php?v=NKh3_tl-lTs
+http://127.0.0.1:8081/youtube.php?v=e3o6WA557jA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/yeUQf3hlLBHgQST5CSoYlgYjPQrqG_UusKF4JwFc1PVpzUtqfmzyMulqLdxZ44CJziJcjybKXQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",قناة حنان لتعليم التجويد
+http://127.0.0.1:8081/youtube.php?v=3v_2h-LUrkQ
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ag8rQR6seAUsGssKh8hJHxVEtEwKO5roNVOleIoKhSvYoMtv75o_0XnxLMdfwrQ2qE3bVk6m_X0=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Razorback Recon 
+http://127.0.0.1:8081/youtube.php?v=rQhFgnhwMqw
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_krSAGrXT938zsMLmQ3AHfrFZKlFy848RirenLFPPjwXA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",MotorManiaTV
+http://127.0.0.1:8081/youtube.php?v=byBNjAR8jS4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lgDc4jXC6kTLWGJ0jTDBE1Ps2PEb3gxgkY73lpPKTjXA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Proxsys Cup
+http://127.0.0.1:8081/youtube.php?v=pBEZsRTzmu4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lc4XUzPWaupatWCVHzm-pWRypC4Kq4UggT4GP-3TScJV6gnQUzQp02SjR8-3ac_xf6etzqfa=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",DL TV
+http://127.0.0.1:8081/youtube.php?v=J2bEISuZJ-0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/keQhnQzUnWR_KabBuk2BIy1yKUaAtC_X0LJpXzwfAwAcpqMWJitHZggk712ePAkRbG8AYQsK=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",The Sick Podcast with Tony Marinaro
+http://127.0.0.1:8081/youtube.php?v=Q11FIuDbqeg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/n2M1CTcvU2yNrY-TOoCkFznIBeArCVRHesvhHFht6Ij4oE_AW3fVen9BIs1KXMOk277N_hBDFOU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",GoalDrop Rivals Live
+http://127.0.0.1:8081/youtube.php?v=KkWA3nY32wg
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/93iQXM3g0AZI3kiS9feiWGnaTNuAIm9fZuAZ-WgvWY_WrgVo0rXdXg8iu-8CqIjcH4IKrXc30Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Radio Jornal
+http://127.0.0.1:8081/youtube.php?v=oGGTJzFPGiU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/szD0gvAZY_yZZSek-Rqhd0LShBzUfYQkEHIthYPKL0MWd_57hfzG6llX1KiMzOvO360KwLvS=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",La Casaca Futbol
+http://127.0.0.1:8081/youtube.php?v=MAUrVus1Tjo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SPPCx7MxrSOtxsbkJqlQ794X3q-kFihOxTt9Qi0xO6zTH9eO0Jj1piymlDhTVSGdqFrNjHjbs8Q=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",O'SONINKARA TV
+http://127.0.0.1:8081/youtube.php?v=VXOdmx0Inb0
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/8i1smmWwTbUSft1rguWu5AUi8BRrSZH7JqwYAkKtLQ1G8X7sBEDzPUPzvQwVd4Aaa2UqjlChbPs=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FuPa Niederrhein
+http://127.0.0.1:8081/youtube.php?v=E6ewiSJSOOk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/TtoaWvPHqiBgbYn-vVhDw1QKQwGwn23R9OyNBAlU4IWG8UnU6wWXq665b8GqTdR-HnovhwOhpmw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Itatiaia Esporte
+http://127.0.0.1:8081/youtube.php?v=pk4u4HuxNUU
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/fOqBcGEQLOZ3VT7YCrC7YkbOI3fVR0AHgDrA2DwOvjyIBXECTNuFEyV0A1YQM1SY22dYNo0EWg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Elheddaf TV Compte
+http://127.0.0.1:8081/youtube.php?v=wepEy6KhbTI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/WCrVC2lnS-Z6wcwlV7IChMBUp7BwlO9HZOOpTkj4zQaTY9AumhfUEk4ezEU12W_XarXijoqhAg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",La Poche Bleue
+http://127.0.0.1:8081/youtube.php?v=f5j02ppY4Ic
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/_QxifnD7wklsDb8Qymw0P83GdcFVBuv-ugbe0wIQ9M353pDlG2ou2w7MHg2jHQqsRfG4aHP1=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Barcelona Latam SD
+http://127.0.0.1:8081/youtube.php?v=AOMlSwNBn30
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_m2Zd82ML8n0z3PYrS6S65IFwmBTpPwxY_9hRXKSRm7i-I=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Monterrico TV HD - Carreras
+http://127.0.0.1:8081/youtube.php?v=uEQPZ7UK6f4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/bs7OQb8JKsTXsMTdcsgUW1liGjmoakltixGkpQ3cja-qVIMblJ4AK_ljpVD8jb-gWkDVWwKD=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Yarıştayız
-http://127.0.0.1:8081/youtube.php?v=XB-4XbwAVZc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/e1RBarT-869x4JPy4ZCf1GM8aRuWdrc0CSPOk51QhGcmXPUjhNnvFM4uu8QTS6XC_3071p1DhA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Moçambique em Fatos
-http://127.0.0.1:8081/youtube.php?v=NUa7wsqep8E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/hM_YpoDmpXbfNT53PVzJyOtKZawuW6PMNJoKPAvPulMlYKicNN52N0gcpLMzdmYbB69eAgWx=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",The Leeds View
-http://127.0.0.1:8081/youtube.php?v=wDBSQuoOTTw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/xgUhD2xnCKqZrBgwpF-BWL62toW_HdVDGSDFVSoIa2GwXBqoxucvOPDjp7k7GKm5B8UECftiU-w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",JaguarGator9
-http://127.0.0.1:8081/youtube.php?v=BEnU1JJw3WA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/nlR00gjmTb-QHxcnrnggWf6ktXWQzjdIuFuBm37nn9fXqmDw1oqObi_vUV25AYEmAIgT281lKw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FULL MATCH SPORTS
-http://127.0.0.1:8081/youtube.php?v=MxasEKa4A6E
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/9Ty0ewvQ-8xa2nZoUIwrp9lIyppwnd86r1yzZCO4LI1GAnFUI159NbGqcwIUamd7gMkFujsuAQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Notre Dame Football on Blue & Gold
-http://127.0.0.1:8081/youtube.php?v=7RCePpUDoPs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_l_5XetE8hizIRFb4zq1wGz8Ml8T4GqImJHcDsADpGmQ3E=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FightsportPL
-http://127.0.0.1:8081/youtube.php?v=XECdPWi0EE8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/WBrkXbLSNji1Fj-RmOwm8nK2Lhd1kWQnVoBCldDPlNU_J5y_FAqCNnG7kTKpEaH_rbwOc3tkFA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Iowa Everywhere
-http://127.0.0.1:8081/youtube.php?v=YmhKQGvPlqw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/5rT1OZVTsGftPzI1kIq0hfjmvGPSwrYNbRbsl0XwIY99brOwr5x_NgZhJT9G0Jjvt5hFzNNR=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Irish Breakdown - Notre Dame Football
-http://127.0.0.1:8081/youtube.php?v=aF7yqhSyjM4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Aisd_fw6-cyruMCafHYHLw3ke5mc_FdC1CEK2Kn66NEczDkQtQaS9vF-vSFaMlL7HqiRQrjV=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Fala Vascão
-http://127.0.0.1:8081/youtube.php?v=HvjSX7dfq1Q
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/03BC3eMX7ZMzSCv2I6QTfi_ynh0A4DDZLFs6715Ww746IwCgJMzakCaMZChgmjmH4E2ka8YfOg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Dr Delay
-http://127.0.0.1:8081/youtube.php?v=DpV4dq8UxKI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/MQ4DNjcwvd1EhqpAJxekLyApzpKQCTi3qbBxDfHDWXVVCT7tp_W88a6uo8HqclcBlGpKGuQubQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Polinesiaalema
-http://127.0.0.1:8081/youtube.php?v=Mx79n4GvRvY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/tc4vfq0p5Hzi9U8OmXhnMk4pB6rDZLaFYEMmfQ3WznvYSWFwygnYH1abShLhvH2s7cazkkYr=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",MasterStreaming
-http://127.0.0.1:8081/youtube.php?v=fQlVTuehRIA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/p_g4O_8MO1ybTRIQJ7zJkTcVDTPOVcwOjjEci1j310Buhq4M4WYK1BYVTfQ-3W484fRTnkq2eg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",American Cornhole
-http://127.0.0.1:8081/youtube.php?v=hgvtFBVuerc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/rjK50beKQeF5pSZAX-Pgf1yblRU68WfWchFYFOqkkBydTvIF6F2v9sK5avzN_-fOuLJ5ojKk9w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",The W.A.D.E. Concept
-http://127.0.0.1:8081/youtube.php?v=21R3NJ_ftrM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/mr56_VEIaBo5V7Acl1DoYFmkBBr0slFN8uo7eKygHBgm6DY6HZOglV1XO0tvjYn1kVCSlXKIBfk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Berat Kunt
-http://127.0.0.1:8081/youtube.php?v=fS4UPHUr3iE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/hXbz-_czv5EsfQORsbUJzudViMnZYCa9NW0xHnTV81rIvzsCmcDAK7u6cekO_3I1PCWnfWsf=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Junior Snooker
-http://127.0.0.1:8081/youtube.php?v=-BMGA0Z8hj8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/kzZrB14ZDqHBOQBpksnMCViG5cot4LMtmxS2-Br2AXy40niqniBRko-j6MOoD7qoTepEBaSiQQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",COME BOLA TV ⚽️📺
-http://127.0.0.1:8081/youtube.php?v=uLWEssCrXYc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/i_nrwhCjuhW-XibmYmGBLptarZmwXf5qma5vXgVEVZKR7FkpPvjx4oWt5vUccCBI2WIn3RscRFI=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",talkSPORT
-http://127.0.0.1:8081/youtube.php?v=0i8i4GtG1n0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Bx2eyyip0razmwB0MuLRg5Yha1LpgP0lDtFWlzYQD0BeJizOENaH8iCtfuzB6dWbXQou4zH_=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",LeeGamerUK
-http://127.0.0.1:8081/youtube.php?v=3VZZ-J2gn54
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/5scQvvSn1nXp-vRuxSehv5GUiE-u-cUZxphL5fmfp5IyOjNRqye3fr4XyzaZCawyBXslw8nU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Energia 97 FM
-http://127.0.0.1:8081/youtube.php?v=UNwHg8UaXOY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/SxGriPcjYll9YpKrv4bg_vbCnQHYdwnU4fcPfCs4zAXpOTYXnbldyMd8at9XzxcK63e5meVz=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Sports Show
-http://127.0.0.1:8081/youtube.php?v=oyY1X990JZE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/QX0dakOxId8E6ugcseBminjae37-eNK0_MXmF-xmQ_5qM1PuyVnrP6f3Rix7lLP5G18nSRVdTQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Dr VAR - رفيق عطاالله 
-http://127.0.0.1:8081/youtube.php?v=NVtfkyc_mhs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lDsPn1wlbaX427lUjEzDvNPaEQN5ytfAILNBmE5j675LOSvkkMHPWLKvQd1MKToZgYOn626eeQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Fuera de Juego
-http://127.0.0.1:8081/youtube.php?v=z4KeGx1wzW8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/kmZ3jLSOA9ZXqioxUIcv_Ki_HoRxoNNNJYy22BESJ4uVxFHVaDSbzNCOi9gFicPQfIxLHJcOTw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Shab Gameplay
-http://127.0.0.1:8081/youtube.php?v=rt-XkW35-Xs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/OE7wgfEHKhIqKc12iC4PmC8SzOqxzu3746Sg9c_-ML2JaGwKzbIuVmJqzju47TPPRVCUncdlWM4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",SportsFlare
-http://127.0.0.1:8081/youtube.php?v=6-bo_ksANo0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nyo1giYTPTF6T7Yepr_lQb_r2g_Si8vYWC3pV2NuLHEMQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",PTC LIVE
-http://127.0.0.1:8081/youtube.php?v=pYyefHvxDRA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/l7x2W8kar-zmUTcvlVsZToFd-PgIzpUokz6ZZ0a-t7PYJ4LedCnl-Y4Zt0Tu0jiRoXBMtrJ6VA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",On the Go with C-LO
-http://127.0.0.1:8081/youtube.php?v=XV1Jlh0Gsto
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mlDlf0_SPXgzkQ7HC7V6wpaVJrasWa14-flP6QogfTYZc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Always Irish
-http://127.0.0.1:8081/youtube.php?v=BUiu11uxxRw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ePoWTjxBB2PWUReiCJS0doeVfkqcGpqsnRl0fV9F4_MAO4s4nz0JX-G6nxZFaGa5sdffQnbJWEM=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",TMC Esporte
-http://127.0.0.1:8081/youtube.php?v=TxkAGFBPnJY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/dqoDivmbeMV9op_PeXSmqfrGD2Xj8vj5_6cfrDgLNY1PcMNjn70pfqy8bEGIX_gEKr97UZI7FA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Atakan Kurt
-http://127.0.0.1:8081/youtube.php?v=wxGBDd28CPc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/Zc4Y4NBY_uaUmMeZmdDEKHNvezVNTRd2GFlhz91dlYfniZnQOSG9U0cMj9W4lDn0j2bcTWsY=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ERICK FUTSAL DA QUEBRADA 
-http://127.0.0.1:8081/youtube.php?v=_CU90Aaoc3c
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/3Jhpw6jOPR_Y9YqeLipcLE0lAY-T6A0wLciRLX0TZcdt9BkxagYEUwlwHImcsHyoyiRQTXNZ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Corning Sports Report / Redline Media Alliance
-http://127.0.0.1:8081/youtube.php?v=wVVv25naaRw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/lt_kwmwtes4oSn-YdEaLrMRKjSH_83tOfhZxCu47C91ZmG2Ihq9WTVkmeR2Rw0fjHcE9X_1ozac=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",KINGS SPORTS
-http://127.0.0.1:8081/youtube.php?v=-_ssK4dlTGk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/CN1bi3gfuKcVJfStxfO1V3-X261QTls329V3nU95ymRKNNSwHmYy2MIWMkfaNuSTBZiBVYguuA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Esporte Band RS
-http://127.0.0.1:8081/youtube.php?v=zdx4hDsRyaY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/BriqUL6NQxjbOqFYvlNcH_kxbF1NCd757tfD5pdhL-t7yTfkaNampGbePRat-6hfR19YH_Ii=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",7ette De Coppe
-http://127.0.0.1:8081/youtube.php?v=roDzKkgv6fU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/wk1IDx9RrjUeeAOOWUmuQhxgCJFgyBpZjjhPTzR3NGNCwbBLjJFr1CtpiRZEfdylnUvOX5va=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Itatiaia
-http://127.0.0.1:8081/youtube.php?v=EddLdP3B5gA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/-6McQ7BT4qJr82q4CPlwQguaYw9sw44vjIFc-3uuq0Sx_jrBdbMKR5AC8ctxQDeqCLX9P_vEwA=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Notre Dame Football on IrishSportsDaily
-http://127.0.0.1:8081/youtube.php?v=PKsL0q02tWE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zr3ghHA2E4X596JzFR6tpyAWm_FF4n7-y7j_H0lNLgVZgu3V90zIxV5euokEK-V0Cf_6kX8R=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Şabo TV
-http://127.0.0.1:8081/youtube.php?v=RhC6NQe5Ve0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zNorXnGxGzpL02ct0q3TWrT4uwi9i1gzD83awli92UUCKlPgbTJwS1nNinDNyB85PYNgIlcR1A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Leeds Lately
-http://127.0.0.1:8081/youtube.php?v=W1Fc_YN5Uo4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7gjpZ48eW8m7Ce5sWqNLPVQGyQ_FBde1X_HEXM5jWCsh2HbuYpn3UsweOw1bW5RWHiDbb_j5ZOk=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Locked On Irish
-http://127.0.0.1:8081/youtube.php?v=R4E4AZstpX4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/7we5588ANwAfZk8gwsDES2CwavMvbI6gqRHB5YOBUofywPlgsplRd0SHb_XusNNyd55_Ikbglw=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",93.7 The Fan
-http://127.0.0.1:8081/youtube.php?v=TX_lK713lsU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/niU-eAWWfmFILl-YAPjAyh5UdOKHmU_qwxITCzj0mWB_xTG5QnWL3i1G0K_x53vfnr_znfuBF3k=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Goal Pro
-http://127.0.0.1:8081/youtube.php?v=QE4p7wiX-9o
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mmKYkY0wDcfc5oj-DRGhmKnP2PynhTqdGDZQ6FizIh8A=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",From the Hawkeye of the Storm
-http://127.0.0.1:8081/youtube.php?v=pcbGpJ9knVY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/NWl_UNNz_AnnLrAKu7CWvstSIeeqNyziyvzYB25EZtX9dhMEvv2wSqPYxmU8t_dTh7WZBFCq_tc=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",FPL Ryan
-http://127.0.0.1:8081/youtube.php?v=WHVz25RXiY0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/canCljuPbi7mJYjv7GOzCDg6Ldpx33qjzw9BcEiXTeVWfYJwhSBo0WAbEIADEvticGMKzvMg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Bengals On The Brain
-http://127.0.0.1:8081/youtube.php?v=ECjbG-bO8gM
+http://127.0.0.1:8081/youtube.php?v=ijTOOohhtGA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/FaPLUpPiw9EiJsQm0dIIs3Ouv4m65fqXw8Ix5FmfPzxoTtEMB_6u3N9BNvgZfBciQXF1g10XuB4=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",QSVS - Qui Studio a Voi Stadio - TELELOMBARDIA
+http://127.0.0.1:8081/youtube.php?v=smcQvzsh5Qo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nzQp4JUOA-9jnV38-4Wk-ZKTpJgiQvLAWVxdxup0bHH-o=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",ByDiegoX10
+http://127.0.0.1:8081/youtube.php?v=WRBlwam5WYc
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/icvn30XisOV0JzNVa9iQZPrpqnbsolWHFQFlqNYlL1dQyclLhBj8EkgXE_EJl_mgflX38_Ua=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Kairo Buckets Media
+http://127.0.0.1:8081/youtube.php?v=arvPfbBFdzw
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/zgTtu7v81OZRBTXxhyFQGYPXruHdH1JjM9Fpmev3KYPuSgXYQ8ixoZLUntwWJ_fsCyBb4RJW=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",A Spor
-http://127.0.0.1:8081/youtube.php?v=7q7RJJlcIiU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mHvtIWKebjSrJiBAy0z6K5iImrj8gq5-PbihFvOJov0w=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Tucson Dragway
-http://127.0.0.1:8081/youtube.php?v=Nv0sHjGQQUk
+http://127.0.0.1:8081/youtube.php?v=fxYtDJahTuM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/KEPHMp8RBUzOlhwyDWuZUNKEfO-Z6AB9eky18at5hvwgOUsG0OB3Uh4RA0njCB6fvH9rG0cwog=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",Cerebro Culé
+http://127.0.0.1:8081/youtube.php?v=-uzGBWuCoiI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_nC6IMKC_Pv9Sa04yvD2WaHLX1pqJgh1knwLO5ojWgU=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",CPTC Racing
+http://127.0.0.1:8081/youtube.php?v=KA6azNmyazs
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/mfJxyFzd9ibP2Sj0IoJENR-gw7XbvjYqn2ZA028TsBssqxuruUytpNXcnVERrj6YG7mERcMinQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube運動直播",H.  Presidente Remón, Panamá
+http://127.0.0.1:8081/youtube.php?v=bl9X55aX2Hk
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/0rrL8gAveYZwaXjasWi0I_SZmeY9vbCoivnFbPSyd5laJhyzZyfBkkNnxgypiGAQS455CrYTxQ=s68-c-k-c0x00ffffff-no-rj" group-title="youtube少兒直播",Hasbro
 http://127.0.0.1:8081/youtube.php?v=TZ3mxF4U__k
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://yt3.ggpht.com/HX0bZ7VaRo1oQzXYOfYkcCfVs2ksIvOcq9MGbiyDTP1g5KebbYlh4tsAGy4HOdnznp-w0Mtbqg=s68-c-k-c0x00ffffff-no-rj" group-title="youtube少兒直播",The Amazing World of Gumball

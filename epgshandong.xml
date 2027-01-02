@@ -27,1132 +27,1054 @@
   <channel id="山东少儿频道">
     <display-name lang="zh">山东少儿频道</display-name>
   </channel>
-  <programme start="20270102000000 +0800" stop="20270102031000 +0800" channel="山东卫视">
-    <title lang="zh">戏宇宙经典季</title>
-  </programme>
-  <programme start="20270102031000 +0800" stop="20270102042000 +0800" channel="山东卫视">
+  <programme start="20270103000000 +0800" stop="20270103043000 +0800" channel="山东卫视">
     <title lang="zh">戏宇宙第二季</title>
   </programme>
-  <programme start="20270102042000 +0800" stop="20270102045500 +0800" channel="山东卫视">
-    <title lang="zh">铁道游击队-1</title>
+  <programme start="20270103043000 +0800" stop="20270103050500 +0800" channel="山东卫视">
+    <title lang="zh">铁道游击队-4</title>
   </programme>
-  <programme start="20270102045500 +0800" stop="20270102054000 +0800" channel="山东卫视">
-    <title lang="zh">铁道游击队-2</title>
+  <programme start="20270103050500 +0800" stop="20270103055000 +0800" channel="山东卫视">
+    <title lang="zh">铁道游击队-5</title>
   </programme>
-  <programme start="20270102054000 +0800" stop="20270102062800 +0800" channel="山东卫视">
-    <title lang="zh">铁道游击队-3</title>
+  <programme start="20270103055000 +0800" stop="20270103064000 +0800" channel="山东卫视">
+    <title lang="zh">铁道游击队-6</title>
   </programme>
-  <programme start="20270102062800 +0800" stop="20270102070000 +0800" channel="山东卫视">
-    <title lang="zh">纪录片：记住乡愁</title>
+  <programme start="20270103064000 +0800" stop="20270103070000 +0800" channel="山东卫视">
+    <title lang="zh">五洲四海山东人</title>
   </programme>
-  <programme start="20270102070000 +0800" stop="20270102073600 +0800" channel="山东卫视">
+  <programme start="20270103070000 +0800" stop="20270103073700 +0800" channel="山东卫视">
     <title lang="zh">早安山东</title>
   </programme>
-  <programme start="20270102073600 +0800" stop="20270102080700 +0800" channel="山东卫视">
+  <programme start="20270103073700 +0800" stop="20270103080900 +0800" channel="山东卫视">
     <title lang="zh">乐享食光</title>
   </programme>
-  <programme start="20270102080700 +0800" stop="20270102085400 +0800" channel="山东卫视">
-    <title lang="zh">戏宇宙海外季-3</title>
+  <programme start="20270103080900 +0800" stop="20270103085900 +0800" channel="山东卫视">
+    <title lang="zh">戏宇宙海外季-5</title>
   </programme>
-  <programme start="20270102085400 +0800" stop="20270102094500 +0800" channel="山东卫视">
-    <title lang="zh">戏宇宙海外季-4</title>
+  <programme start="20270103085900 +0800" stop="20270103094600 +0800" channel="山东卫视">
+    <title lang="zh">戏宇宙海外季-6</title>
   </programme>
-  <programme start="20270102094500 +0800" stop="20270102102300 +0800" channel="山东卫视">
+  <programme start="20270103094600 +0800" stop="20270103102500 +0800" channel="山东卫视">
     <title lang="zh">大医本草堂</title>
   </programme>
-  <programme start="20270102102300 +0800" stop="20270102120800 +0800" channel="山东卫视">
+  <programme start="20270103102500 +0800" stop="20270103120800 +0800" channel="山东卫视">
     <title lang="zh">探寻齐鲁大地上的文化标识</title>
   </programme>
-  <programme start="20270102120800 +0800" stop="20270102130100 +0800" channel="山东卫视">
-    <title lang="zh">纪录片：义净-3</title>
+  <programme start="20270103120800 +0800" stop="20270103125800 +0800" channel="山东卫视">
+    <title lang="zh">纪录片：义净5-5</title>
   </programme>
-  <programme start="20270102130100 +0800" stop="20270102135300 +0800" channel="山东卫视">
-    <title lang="zh">纪录片：义净-4</title>
+  <programme start="20270103125800 +0800" stop="20270103135200 +0800" channel="山东卫视">
+    <title lang="zh">纪录片：中国家风</title>
   </programme>
-  <programme start="20270102135300 +0800" stop="20270102143300 +0800" channel="山东卫视">
-    <title lang="zh">东方-6</title>
+  <programme start="20270103135200 +0800" stop="20270103143200 +0800" channel="山东卫视">
+    <title lang="zh">东方-11</title>
   </programme>
-  <programme start="20270102143300 +0800" stop="20270102151300 +0800" channel="山东卫视">
-    <title lang="zh">东方-7</title>
+  <programme start="20270103143200 +0800" stop="20270103151200 +0800" channel="山东卫视">
+    <title lang="zh">东方-12</title>
   </programme>
-  <programme start="20270102151300 +0800" stop="20270102160100 +0800" channel="山东卫视">
-    <title lang="zh">东方-8</title>
+  <programme start="20270103151200 +0800" stop="20270103160100 +0800" channel="山东卫视">
+    <title lang="zh">东方-13</title>
   </programme>
-  <programme start="20270102160100 +0800" stop="20270102164300 +0800" channel="山东卫视">
-    <title lang="zh">东方-9</title>
+  <programme start="20270103160100 +0800" stop="20270103164200 +0800" channel="山东卫视">
+    <title lang="zh">东方-14</title>
   </programme>
-  <programme start="20270102164300 +0800" stop="20270102173200 +0800" channel="山东卫视">
-    <title lang="zh">东方-10</title>
+  <programme start="20270103164200 +0800" stop="20270103173100 +0800" channel="山东卫视">
+    <title lang="zh">东方-15</title>
   </programme>
-  <programme start="20270102173200 +0800" stop="20270102180600 +0800" channel="山东卫视">
+  <programme start="20270103173100 +0800" stop="20270103180500 +0800" channel="山东卫视">
     <title lang="zh">乐享食光</title>
   </programme>
-  <programme start="20270102180600 +0800" stop="20270102182100 +0800" channel="山东卫视">
-    <title lang="zh">五洲四海山东人</title>
+  <programme start="20270103180500 +0800" stop="20270103182000 +0800" channel="山东卫视">
+    <title lang="zh">品牌山东</title>
   </programme>
-  <programme start="20270102182100 +0800" stop="20270102183000 +0800" channel="山东卫视">
+  <programme start="20270103182000 +0800" stop="20270103183000 +0800" channel="山东卫视">
     <title lang="zh">齐鲁先锋</title>
   </programme>
-  <programme start="20270102183000 +0800" stop="20270102190000 +0800" channel="山东卫视">
+  <programme start="20270103183000 +0800" stop="20270103190000 +0800" channel="山东卫视">
     <title lang="zh">山东新闻联播</title>
   </programme>
-  <programme start="20270102190000 +0800" stop="20270102193800 +0800" channel="山东卫视">
+  <programme start="20270103190000 +0800" stop="20270103193800 +0800" channel="山东卫视">
     <title lang="zh">中央台新闻联播</title>
   </programme>
-  <programme start="20270102193800 +0800" stop="20270102203700 +0800" channel="山东卫视">
-    <title lang="zh">伟大的长征-3</title>
+  <programme start="20270103193800 +0800" stop="20270103203700 +0800" channel="山东卫视">
+    <title lang="zh">伟大的长征-5</title>
   </programme>
-  <programme start="20270102203700 +0800" stop="20270102212500 +0800" channel="山东卫视">
-    <title lang="zh">伟大的长征-4</title>
+  <programme start="20270103203700 +0800" stop="20270103212500 +0800" channel="山东卫视">
+    <title lang="zh">伟大的长征-6</title>
   </programme>
-  <programme start="20270102212500 +0800" stop="20270102213900 +0800" channel="山东卫视">
+  <programme start="20270103212500 +0800" stop="20270103213700 +0800" channel="山东卫视">
     <title lang="zh">闪电微综艺 我行我唱 我要上春晚</title>
   </programme>
-  <programme start="20270102213900 +0800" stop="20270102214500 +0800" channel="山东卫视">
+  <programme start="20270103213700 +0800" stop="20270103214300 +0800" channel="山东卫视">
     <title lang="zh">纪录片：国宝时刻第二季</title>
   </programme>
-  <programme start="20270102214500 +0800" stop="20270102220000 +0800" channel="山东卫视">
+  <programme start="20270103214300 +0800" stop="20270103220000 +0800" channel="山东卫视">
     <title lang="zh">探寻齐鲁大地上的文化标识</title>
   </programme>
-  <programme start="20270102220000 +0800" stop="20270102222700 +0800" channel="山东卫视">
+  <programme start="20270103220000 +0800" stop="20270103222700 +0800" channel="山东卫视">
     <title lang="zh">山东新闻联播</title>
   </programme>
-  <programme start="20270102222700 +0800" stop="20270102223300 +0800" channel="山东卫视">
+  <programme start="20270103222700 +0800" stop="20270103223400 +0800" channel="山东卫视">
     <title lang="zh">纪录片：国宝时刻第二季</title>
   </programme>
-  <programme start="20270102223300 +0800" stop="20270102231800 +0800" channel="山东卫视">
-    <title lang="zh">小巷人家-16</title>
+  <programme start="20270103223400 +0800" stop="20270103232100 +0800" channel="山东卫视">
+    <title lang="zh">小巷人家-18</title>
   </programme>
-  <programme start="20270102231800 +0800" stop="20270102235959 +0800" channel="山东卫视">
-    <title lang="zh">小巷人家-17</title>
+  <programme start="20270103232100 +0800" stop="20270103235959 +0800" channel="山东卫视">
+    <title lang="zh">小巷人家-19</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102000105 +0800" channel="山东新闻频道">
-    <title lang="zh">健康山东</title>
-  </programme>
-  <programme start="20270102000105 +0800" stop="20270102004105 +0800" channel="山东新闻频道">
-    <title lang="zh">闪电大视野</title>
-  </programme>
-  <programme start="20270102004105 +0800" stop="20270102011105 +0800" channel="山东新闻频道">
+  <programme start="20270103000000 +0800" stop="20270103010905 +0800" channel="山东新闻频道">
     <title lang="zh">理响中国</title>
   </programme>
-  <programme start="20270102011105 +0800" stop="20270102011905 +0800" channel="山东新闻频道">
+  <programme start="20270103010905 +0800" stop="20270103011705 +0800" channel="山东新闻频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102011905 +0800" stop="20270102012405 +0800" channel="山东新闻频道">
+  <programme start="20270103011705 +0800" stop="20270103012205 +0800" channel="山东新闻频道">
     <title lang="zh">齐鲁先锋</title>
   </programme>
-  <programme start="20270102012405 +0800" stop="20270102014805 +0800" channel="山东新闻频道">
+  <programme start="20270103012205 +0800" stop="20270103014605 +0800" channel="山东新闻频道">
     <title lang="zh">健康山东</title>
   </programme>
-  <programme start="20270102014805 +0800" stop="20270102022805 +0800" channel="山东新闻频道">
+  <programme start="20270103014605 +0800" stop="20270103022605 +0800" channel="山东新闻频道">
     <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102022805 +0800" stop="20270102025805 +0800" channel="山东新闻频道">
+  <programme start="20270103022605 +0800" stop="20270103025605 +0800" channel="山东新闻频道">
     <title lang="zh">理响中国</title>
   </programme>
-  <programme start="20270102025805 +0800" stop="20270102030605 +0800" channel="山东新闻频道">
+  <programme start="20270103025605 +0800" stop="20270103030405 +0800" channel="山东新闻频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102030605 +0800" stop="20270102031235 +0800" channel="山东新闻频道">
+  <programme start="20270103030405 +0800" stop="20270103030905 +0800" channel="山东新闻频道">
     <title lang="zh">齐鲁先锋</title>
   </programme>
-  <programme start="20270102031235 +0800" stop="20270102035235 +0800" channel="山东新闻频道">
+  <programme start="20270103030905 +0800" stop="20270103034905 +0800" channel="山东新闻频道">
     <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102035235 +0800" stop="20270102040035 +0800" channel="山东新闻频道">
+  <programme start="20270103034905 +0800" stop="20270103035835 +0800" channel="山东新闻频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102040035 +0800" stop="20270102044635 +0800" channel="山东新闻频道">
+  <programme start="20270103035835 +0800" stop="20270103043835 +0800" channel="山东新闻频道">
     <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102044635 +0800" stop="20270102045435 +0800" channel="山东新闻频道">
+  <programme start="20270103043835 +0800" stop="20270103044635 +0800" channel="山东新闻频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102045435 +0800" stop="20270102051835 +0800" channel="山东新闻频道">
-    <title lang="zh">健康山东</title>
-  </programme>
-  <programme start="20270102051835 +0800" stop="20270102052635 +0800" channel="山东新闻频道">
-    <title lang="zh">体育新闻</title>
-  </programme>
-  <programme start="20270102052635 +0800" stop="20270102053000 +0800" channel="山东新闻频道">
-    <title lang="zh">大美齐鲁</title>
-  </programme>
-  <programme start="20270102053000 +0800" stop="20270102055000 +0800" channel="山东新闻频道">
-    <title lang="zh">五洲四海山东人</title>
-  </programme>
-  <programme start="20270102055000 +0800" stop="20270102055240 +0800" channel="山东新闻频道">
-    <title lang="zh">烟火升腾处</title>
-  </programme>
-  <programme start="20270102055240 +0800" stop="20270102063240 +0800" channel="山东新闻频道">
-    <title lang="zh">闪电大视野</title>
-  </programme>
-  <programme start="20270102063240 +0800" stop="20270102070000 +0800" channel="山东新闻频道">
-    <title lang="zh">健康山东</title>
-  </programme>
-  <programme start="20270102070000 +0800" stop="20270102073420 +0800" channel="山东新闻频道">
-    <title lang="zh">早安山东</title>
-  </programme>
-  <programme start="20270102073420 +0800" stop="20270102073700 +0800" channel="山东新闻频道">
-    <title lang="zh">烟火升腾处</title>
-  </programme>
-  <programme start="20270102073700 +0800" stop="20270102081100 +0800" channel="山东新闻频道">
-    <title lang="zh">早安山东</title>
-  </programme>
-  <programme start="20270102081100 +0800" stop="20270102083730 +0800" channel="山东新闻频道">
-    <title lang="zh">山东新闻联播</title>
-  </programme>
-  <programme start="20270102083730 +0800" stop="20270102090530 +0800" channel="山东新闻频道">
-    <title lang="zh">记住乡愁</title>
-  </programme>
-  <programme start="20270102090530 +0800" stop="20270102090600 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--人物中国</title>
-  </programme>
-  <programme start="20270102090600 +0800" stop="20270102091200 +0800" channel="山东新闻频道">
-    <title lang="zh">光耀齐鲁</title>
-  </programme>
-  <programme start="20270102091200 +0800" stop="20270102091800 +0800" channel="山东新闻频道">
-    <title lang="zh">光耀齐鲁</title>
-  </programme>
-  <programme start="20270102091800 +0800" stop="20270102100055 +0800" channel="山东新闻频道">
-    <title lang="zh">闪电大视野</title>
-  </programme>
-  <programme start="20270102100055 +0800" stop="20270102103415 +0800" channel="山东新闻频道">
-    <title lang="zh">理响中国</title>
-  </programme>
-  <programme start="20270102103415 +0800" stop="20270102105815 +0800" channel="山东新闻频道">
-    <title lang="zh">健康山东</title>
-  </programme>
-  <programme start="20270102105815 +0800" stop="20270102110715 +0800" channel="山东新闻频道">
-    <title lang="zh">体育新闻</title>
-  </programme>
-  <programme start="20270102110715 +0800" stop="20270102111215 +0800" channel="山东新闻频道">
-    <title lang="zh">齐鲁先锋</title>
-  </programme>
-  <programme start="20270102111215 +0800" stop="20270102113000 +0800" channel="山东新闻频道">
-    <title lang="zh">直通荣成</title>
-  </programme>
-  <programme start="20270102113000 +0800" stop="20270102123135 +0800" channel="山东新闻频道">
-    <title lang="zh">新闻午班车</title>
-  </programme>
-  <programme start="20270102123135 +0800" stop="20270102125705 +0800" channel="山东新闻频道">
-    <title lang="zh">记住乡愁</title>
-  </programme>
-  <programme start="20270102125705 +0800" stop="20270102125735 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--奋进中国</title>
-  </programme>
-  <programme start="20270102125735 +0800" stop="20270102133850 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录片长山列岛</title>
-  </programme>
-  <programme start="20270102133850 +0800" stop="20270102134815 +0800" channel="山东新闻频道">
-    <title lang="zh">体育新闻</title>
-  </programme>
-  <programme start="20270102134815 +0800" stop="20270102135820 +0800" channel="山东新闻频道">
+  <programme start="20270103044635 +0800" stop="20270103045515 +0800" channel="山东新闻频道">
     <title lang="zh">诗画山东—趵突泉</title>
   </programme>
-  <programme start="20270102135820 +0800" stop="20270102135850 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--文化中国</title>
-  </programme>
-  <programme start="20270102135850 +0800" stop="20270102144810 +0800" channel="山东新闻频道">
-    <title lang="zh">典籍中国-春秋</title>
-  </programme>
-  <programme start="20270102144810 +0800" stop="20270102153100 +0800" channel="山东新闻频道">
-    <title lang="zh">闪电大视野</title>
-  </programme>
-  <programme start="20270102153100 +0800" stop="20270102160100 +0800" channel="山东新闻频道">
-    <title lang="zh">理响中国</title>
-  </programme>
-  <programme start="20270102160100 +0800" stop="20270102160130 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--人物中国</title>
-  </programme>
-  <programme start="20270102160130 +0800" stop="20270102160730 +0800" channel="山东新闻频道">
-    <title lang="zh">光耀齐鲁</title>
-  </programme>
-  <programme start="20270102160730 +0800" stop="20270102161330 +0800" channel="山东新闻频道">
-    <title lang="zh">光耀齐鲁</title>
-  </programme>
-  <programme start="20270102161330 +0800" stop="20270102163010 +0800" channel="山东新闻频道">
-    <title lang="zh">市场监管在线</title>
-  </programme>
-  <programme start="20270102163010 +0800" stop="20270102163710 +0800" channel="山东新闻频道">
-    <title lang="zh">时代追梦人</title>
-  </programme>
-  <programme start="20270102163710 +0800" stop="20270102170210 +0800" channel="山东新闻频道">
+  <programme start="20270103045515 +0800" stop="20270103051915 +0800" channel="山东新闻频道">
     <title lang="zh">健康山东</title>
   </programme>
-  <programme start="20270102170210 +0800" stop="20270102172855 +0800" channel="山东新闻频道">
-    <title lang="zh">记住乡愁</title>
+  <programme start="20270103051915 +0800" stop="20270103052715 +0800" channel="山东新闻频道">
+    <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102172855 +0800" stop="20270102174510 +0800" channel="山东新闻频道">
+  <programme start="20270103052715 +0800" stop="20270103053000 +0800" channel="山东新闻频道">
+    <title lang="zh">大美齐鲁2025</title>
+  </programme>
+  <programme start="20270103053000 +0800" stop="20270103055000 +0800" channel="山东新闻频道">
     <title lang="zh">五洲四海山东人</title>
   </programme>
-  <programme start="20270102174510 +0800" stop="20270102180000 +0800" channel="山东新闻频道">
-    <title lang="zh">共产党员</title>
+  <programme start="20270103055000 +0800" stop="20270103063000 +0800" channel="山东新闻频道">
+    <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102180000 +0800" stop="20270102183000 +0800" channel="山东新闻频道">
+  <programme start="20270103063000 +0800" stop="20270103063240 +0800" channel="山东新闻频道">
+    <title lang="zh">烟火升腾处</title>
+  </programme>
+  <programme start="20270103063240 +0800" stop="20270103070000 +0800" channel="山东新闻频道">
     <title lang="zh">健康山东</title>
   </programme>
-  <programme start="20270102183000 +0800" stop="20270102185920 +0800" channel="山东新闻频道">
+  <programme start="20270103070000 +0800" stop="20270103073700 +0800" channel="山东新闻频道">
+    <title lang="zh">早安山东</title>
+  </programme>
+  <programme start="20270103073700 +0800" stop="20270103081100 +0800" channel="山东新闻频道">
+    <title lang="zh">早安山东</title>
+  </programme>
+  <programme start="20270103081100 +0800" stop="20270103083805 +0800" channel="山东新闻频道">
     <title lang="zh">山东新闻联播</title>
   </programme>
-  <programme start="20270102185920 +0800" stop="20270102193000 +0800" channel="山东新闻频道">
+  <programme start="20270103083805 +0800" stop="20270103090605 +0800" channel="山东新闻频道">
     <title lang="zh">记住乡愁</title>
   </programme>
-  <programme start="20270102193000 +0800" stop="20270102201500 +0800" channel="山东新闻频道">
+  <programme start="20270103090605 +0800" stop="20270103090635 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--人物中国</title>
+  </programme>
+  <programme start="20270103090635 +0800" stop="20270103091235 +0800" channel="山东新闻频道">
+    <title lang="zh">光耀齐鲁-27 陈若克</title>
+  </programme>
+  <programme start="20270103091235 +0800" stop="20270103091835 +0800" channel="山东新闻频道">
+    <title lang="zh">光耀齐鲁-28 汪洋</title>
+  </programme>
+  <programme start="20270103091835 +0800" stop="20270103100200 +0800" channel="山东新闻频道">
     <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102201500 +0800" stop="20270102205000 +0800" channel="山东新闻频道">
+  <programme start="20270103100200 +0800" stop="20270103103420 +0800" channel="山东新闻频道">
     <title lang="zh">理响中国</title>
   </programme>
-  <programme start="20270102205000 +0800" stop="20270102205655 +0800" channel="山东新闻频道">
-    <title lang="zh">国宝时刻</title>
-  </programme>
-  <programme start="20270102205655 +0800" stop="20270102212140 +0800" channel="山东新闻频道">
-    <title lang="zh">走进深蓝</title>
-  </programme>
-  <programme start="20270102212140 +0800" stop="20270102212210 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--文化中国</title>
-  </programme>
-  <programme start="20270102212210 +0800" stop="20270102213000 +0800" channel="山东新闻频道">
-    <title lang="zh">档案泰山</title>
-  </programme>
-  <programme start="20270102213000 +0800" stop="20270102214240 +0800" channel="山东新闻频道">
-    <title lang="zh">晚间新闻</title>
-  </programme>
-  <programme start="20270102214240 +0800" stop="20270102220000 +0800" channel="山东新闻频道">
-    <title lang="zh">共产党员</title>
-  </programme>
-  <programme start="20270102220000 +0800" stop="20270102222535 +0800" channel="山东新闻频道">
-    <title lang="zh">山东新闻联播</title>
-  </programme>
-  <programme start="20270102222535 +0800" stop="20270102224105 +0800" channel="山东新闻频道">
-    <title lang="zh">直通荣成</title>
-  </programme>
-  <programme start="20270102224105 +0800" stop="20270102224935 +0800" channel="山东新闻频道">
-    <title lang="zh">体育新闻</title>
-  </programme>
-  <programme start="20270102224935 +0800" stop="20270102225435 +0800" channel="山东新闻频道">
-    <title lang="zh">齐鲁先锋</title>
-  </programme>
-  <programme start="20270102225435 +0800" stop="20270102225505 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录中国片头--奋进中国</title>
-  </programme>
-  <programme start="20270102225505 +0800" stop="20270102233505 +0800" channel="山东新闻频道">
-    <title lang="zh">纪录片长山列岛</title>
-  </programme>
-  <programme start="20270102233505 +0800" stop="20270102235905 +0800" channel="山东新闻频道">
+  <programme start="20270103103420 +0800" stop="20270103105820 +0800" channel="山东新闻频道">
     <title lang="zh">健康山东</title>
   </programme>
-  <programme start="20270102235905 +0800" stop="20270102235959 +0800" channel="山东新闻频道">
+  <programme start="20270103105820 +0800" stop="20270103110805 +0800" channel="山东新闻频道">
+    <title lang="zh">体育新闻</title>
+  </programme>
+  <programme start="20270103110805 +0800" stop="20270103111305 +0800" channel="山东新闻频道">
+    <title lang="zh">齐鲁先锋</title>
+  </programme>
+  <programme start="20270103111305 +0800" stop="20270103113000 +0800" channel="山东新闻频道">
+    <title lang="zh">东营新时空</title>
+  </programme>
+  <programme start="20270103113000 +0800" stop="20270103123415 +0800" channel="山东新闻频道">
+    <title lang="zh">新闻午班车</title>
+  </programme>
+  <programme start="20270103123415 +0800" stop="20270103125845 +0800" channel="山东新闻频道">
+    <title lang="zh">走进深蓝</title>
+  </programme>
+  <programme start="20270103125845 +0800" stop="20270103125915 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--奋进中国</title>
+  </programme>
+  <programme start="20270103125915 +0800" stop="20270103134110 +0800" channel="山东新闻频道">
+    <title lang="zh">纪录片长山列岛</title>
+  </programme>
+  <programme start="20270103134110 +0800" stop="20270103135035 +0800" channel="山东新闻频道">
+    <title lang="zh">体育新闻</title>
+  </programme>
+  <programme start="20270103135035 +0800" stop="20270103141040 +0800" channel="山东新闻频道">
+    <title lang="zh">五洲四海山东人</title>
+  </programme>
+  <programme start="20270103141040 +0800" stop="20270103141110 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--文化中国</title>
+  </programme>
+  <programme start="20270103141110 +0800" stop="20270103145900 +0800" channel="山东新闻频道">
+    <title lang="zh">典籍中国-春秋</title>
+  </programme>
+  <programme start="20270103145900 +0800" stop="20270103154150 +0800" channel="山东新闻频道">
     <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102003319 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103154150 +0800" stop="20270103161150 +0800" channel="山东新闻频道">
+    <title lang="zh">理响中国</title>
   </programme>
-  <programme start="20270102003319 +0800" stop="20270102011432 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103161150 +0800" stop="20270103161220 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--人物中国</title>
   </programme>
-  <programme start="20270102011432 +0800" stop="20270102015545 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103161220 +0800" stop="20270103161820 +0800" channel="山东新闻频道">
+    <title lang="zh">光耀齐鲁-29 符竹庭</title>
   </programme>
-  <programme start="20270102015545 +0800" stop="20270102023658 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103161820 +0800" stop="20270103163330 +0800" channel="山东新闻频道">
+    <title lang="zh">共产党员</title>
   </programme>
-  <programme start="20270102023658 +0800" stop="20270102032101 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103163330 +0800" stop="20270103165900 +0800" channel="山东新闻频道">
+    <title lang="zh">健康山东</title>
   </programme>
-  <programme start="20270102032101 +0800" stop="20270102040507 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103165900 +0800" stop="20270103172530 +0800" channel="山东新闻频道">
+    <title lang="zh">记住乡愁</title>
   </programme>
-  <programme start="20270102040507 +0800" stop="20270102044912 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103172530 +0800" stop="20270103174150 +0800" channel="山东新闻频道">
+    <title lang="zh">五洲四海山东人</title>
   </programme>
-  <programme start="20270102044912 +0800" stop="20270102053125 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103174150 +0800" stop="20270103180000 +0800" channel="山东新闻频道">
+    <title lang="zh">共产党员</title>
   </programme>
-  <programme start="20270102053125 +0800" stop="20270102060950 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
+  <programme start="20270103180000 +0800" stop="20270103183000 +0800" channel="山东新闻频道">
+    <title lang="zh">大医精诚</title>
   </programme>
-  <programme start="20270102060950 +0800" stop="20270102062650 +0800" channel="齐鲁频道">
-    <title lang="zh">小溪办事</title>
+  <programme start="20270103183000 +0800" stop="20270103185510 +0800" channel="山东新闻频道">
+    <title lang="zh">山东新闻联播</title>
   </programme>
-  <programme start="20270102062650 +0800" stop="20270102064155 +0800" channel="齐鲁频道">
-    <title lang="zh">每日新闻</title>
+  <programme start="20270103185510 +0800" stop="20270103192310 +0800" channel="山东新闻频道">
+    <title lang="zh">记住乡愁</title>
   </programme>
-  <programme start="20270102064155 +0800" stop="20270102070255 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103192310 +0800" stop="20270103193000 +0800" channel="山东新闻频道">
+    <title lang="zh">齐鲁先锋</title>
   </programme>
-  <programme start="20270102070255 +0800" stop="20270102074735 +0800" channel="齐鲁频道">
-    <title lang="zh">终极对决</title>
+  <programme start="20270103193000 +0800" stop="20270103201500 +0800" channel="山东新闻频道">
+    <title lang="zh">闪电大视野</title>
   </programme>
-  <programme start="20270102074735 +0800" stop="20270102083615 +0800" channel="齐鲁频道">
-    <title lang="zh">终极对决</title>
+  <programme start="20270103201500 +0800" stop="20270103204725 +0800" channel="山东新闻频道">
+    <title lang="zh">理响中国</title>
   </programme>
-  <programme start="20270102083615 +0800" stop="20270102085615 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103204725 +0800" stop="20270103205305 +0800" channel="山东新闻频道">
+    <title lang="zh">国宝时刻51--20</title>
   </programme>
-  <programme start="20270102085615 +0800" stop="20270102093615 +0800" channel="齐鲁频道">
-    <title lang="zh">终极对决</title>
+  <programme start="20270103205305 +0800" stop="20270103205805 +0800" channel="山东新闻频道">
+    <title lang="zh">国宝时刻51--23</title>
   </programme>
-  <programme start="20270102093615 +0800" stop="20270102100015 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103205805 +0800" stop="20270103212045 +0800" channel="山东新闻频道">
+    <title lang="zh">品牌山东</title>
   </programme>
-  <programme start="20270102100015 +0800" stop="20270102104815 +0800" channel="齐鲁频道">
-    <title lang="zh">终极对决</title>
+  <programme start="20270103212045 +0800" stop="20270103212115 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--文化中国</title>
   </programme>
-  <programme start="20270102104815 +0800" stop="20270102110945 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103212115 +0800" stop="20270103213000 +0800" channel="山东新闻频道">
+    <title lang="zh">档案泰山6-3 挑山脊梁</title>
   </programme>
-  <programme start="20270102110945 +0800" stop="20270102113000 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103213000 +0800" stop="20270103214000 +0800" channel="山东新闻频道">
+    <title lang="zh">晚间新闻</title>
   </programme>
-  <programme start="20270102113000 +0800" stop="20270102115435 +0800" channel="齐鲁频道">
-    <title lang="zh">小溪办事</title>
+  <programme start="20270103214000 +0800" stop="20270103220000 +0800" channel="山东新闻频道">
+    <title lang="zh">应急在线</title>
   </programme>
-  <programme start="20270102115435 +0800" stop="20270102122035 +0800" channel="齐鲁频道">
-    <title lang="zh">拉呱</title>
+  <programme start="20270103220000 +0800" stop="20270103222535 +0800" channel="山东新闻频道">
+    <title lang="zh">山东新闻联播</title>
   </programme>
-  <programme start="20270102122035 +0800" stop="20270102124435 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103222535 +0800" stop="20270103224105 +0800" channel="山东新闻频道">
+    <title lang="zh">东营新时空</title>
   </programme>
-  <programme start="20270102124435 +0800" stop="20270102125640 +0800" channel="齐鲁频道">
-    <title lang="zh">现场直击</title>
-  </programme>
-  <programme start="20270102125640 +0800" stop="20270102131715 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102131715 +0800" stop="20270102135625 +0800" channel="齐鲁频道">
-    <title lang="zh">养父如山</title>
-  </programme>
-  <programme start="20270102135625 +0800" stop="20270102141755 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102141755 +0800" stop="20270102145055 +0800" channel="齐鲁频道">
-    <title lang="zh">养父如山</title>
-  </programme>
-  <programme start="20270102145055 +0800" stop="20270102151110 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102151110 +0800" stop="20270102155530 +0800" channel="齐鲁频道">
-    <title lang="zh">养父如山</title>
-  </programme>
-  <programme start="20270102155530 +0800" stop="20270102161705 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102161705 +0800" stop="20270102165445 +0800" channel="齐鲁频道">
-    <title lang="zh">养父如山</title>
-  </programme>
-  <programme start="20270102165445 +0800" stop="20270102174500 +0800" channel="齐鲁频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102174500 +0800" stop="20270102181500 +0800" channel="齐鲁频道">
-    <title lang="zh">小溪办事</title>
-  </programme>
-  <programme start="20270102181500 +0800" stop="20270102182500 +0800" channel="齐鲁频道">
-    <title lang="zh">现场直击</title>
-  </programme>
-  <programme start="20270102182500 +0800" stop="20270102191635 +0800" channel="齐鲁频道">
-    <title lang="zh">每日新闻</title>
-  </programme>
-  <programme start="20270102191635 +0800" stop="20270102201420 +0800" channel="齐鲁频道">
-    <title lang="zh">逐风而上</title>
-  </programme>
-  <programme start="20270102201420 +0800" stop="20270102210730 +0800" channel="齐鲁频道">
-    <title lang="zh">逐风而上</title>
-  </programme>
-  <programme start="20270102210730 +0800" stop="20270102215000 +0800" channel="齐鲁频道">
-    <title lang="zh">逐风而上</title>
-  </programme>
-  <programme start="20270102215000 +0800" stop="20270102222535 +0800" channel="齐鲁频道">
-    <title lang="zh">逐风而上</title>
-  </programme>
-  <programme start="20270102222535 +0800" stop="20270102230818 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
-  </programme>
-  <programme start="20270102230818 +0800" stop="20270102235206 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
-  </programme>
-  <programme start="20270102235206 +0800" stop="20270102235959 +0800" channel="齐鲁频道">
-    <title lang="zh">怒火英雄</title>
-  </programme>
-  <programme start="20270102000000 +0800" stop="20270102000600 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102000600 +0800" stop="20270102002600 +0800" channel="山东生活频道">
-    <title lang="zh">乐享银龄</title>
-  </programme>
-  <programme start="20270102002600 +0800" stop="20270102012700 +0800" channel="山东生活频道">
-    <title lang="zh">好品山东</title>
-  </programme>
-  <programme start="20270102012700 +0800" stop="20270102020900 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102020900 +0800" stop="20270102023900 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102023900 +0800" stop="20270102025900 +0800" channel="山东生活频道">
-    <title lang="zh">乐享银龄</title>
-  </programme>
-  <programme start="20270102025900 +0800" stop="20270102041100 +0800" channel="山东生活频道">
-    <title lang="zh">好品山东</title>
-  </programme>
-  <programme start="20270102041100 +0800" stop="20270102045300 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102045300 +0800" stop="20270102052300 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102052300 +0800" stop="20270102055300 +0800" channel="山东生活频道">
-    <title lang="zh">乐享银龄</title>
-  </programme>
-  <programme start="20270102055300 +0800" stop="20270102062400 +0800" channel="山东生活频道">
-    <title lang="zh">中国原产递</title>
-  </programme>
-  <programme start="20270102062400 +0800" stop="20270102070700 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102070700 +0800" stop="20270102073900 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102073900 +0800" stop="20270102080000 +0800" channel="山东生活频道">
-    <title lang="zh">乐享银龄</title>
-  </programme>
-  <programme start="20270102080000 +0800" stop="20270102082900 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102082900 +0800" stop="20270102085100 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102085100 +0800" stop="20270102092000 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102092000 +0800" stop="20270102094100 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102094100 +0800" stop="20270102100900 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102100900 +0800" stop="20270102103100 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102103100 +0800" stop="20270102110200 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102110200 +0800" stop="20270102112400 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102112400 +0800" stop="20270102115500 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102115500 +0800" stop="20270102123900 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102123900 +0800" stop="20270102125900 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102125900 +0800" stop="20270102133000 +0800" channel="山东生活频道">
-    <title lang="zh">中国原产递</title>
-  </programme>
-  <programme start="20270102133000 +0800" stop="20270102135900 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102135900 +0800" stop="20270102142100 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102142100 +0800" stop="20270102145200 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102145200 +0800" stop="20270102151300 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102151300 +0800" stop="20270102154200 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102154200 +0800" stop="20270102160400 +0800" channel="山东生活频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102160400 +0800" stop="20270102163700 +0800" channel="山东生活频道">
-    <title lang="zh">六姊妹</title>
-  </programme>
-  <programme start="20270102163700 +0800" stop="20270102170500 +0800" channel="山东生活频道">
-    <title lang="zh">乐享银龄</title>
-  </programme>
-  <programme start="20270102170500 +0800" stop="20270102175500 +0800" channel="山东生活频道">
-    <title lang="zh">纪录片</title>
-  </programme>
-  <programme start="20270102175500 +0800" stop="20270102191000 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102191000 +0800" stop="20270102194200 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102194200 +0800" stop="20270102200400 +0800" channel="山东生活频道">
-    <title lang="zh">医案</title>
-  </programme>
-  <programme start="20270102200400 +0800" stop="20270102210200 +0800" channel="山东生活频道">
-    <title lang="zh">好品山东</title>
-  </programme>
-  <programme start="20270102210200 +0800" stop="20270102213900 +0800" channel="山东生活频道">
-    <title lang="zh">纪录片</title>
-  </programme>
-  <programme start="20270102213900 +0800" stop="20270102221200 +0800" channel="山东生活频道">
-    <title lang="zh">中国原产递</title>
-  </programme>
-  <programme start="20270102221200 +0800" stop="20270102225400 +0800" channel="山东生活频道">
-    <title lang="zh">生活帮</title>
-  </programme>
-  <programme start="20270102225400 +0800" stop="20270102232400 +0800" channel="山东生活频道">
-    <title lang="zh">中国原产递</title>
-  </programme>
-  <programme start="20270102232400 +0800" stop="20270102235400 +0800" channel="山东生活频道">
-    <title lang="zh">健康生活帮</title>
-  </programme>
-  <programme start="20270102235400 +0800" stop="20270102235959 +0800" channel="山东生活频道">
-    <title lang="zh">医案</title>
-  </programme>
-  <programme start="20270102000000 +0800" stop="20270102001000 +0800" channel="山东体育休闲频道">
+  <programme start="20270103224105 +0800" stop="20270103224935 +0800" channel="山东新闻频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102001000 +0800" stop="20270102014000 +0800" channel="山东体育休闲频道">
+  <programme start="20270103224935 +0800" stop="20270103225435 +0800" channel="山东新闻频道">
+    <title lang="zh">齐鲁先锋</title>
+  </programme>
+  <programme start="20270103225435 +0800" stop="20270103225505 +0800" channel="山东新闻频道">
+    <title lang="zh">（2026年度）纪录中国片头--奋进中国</title>
+  </programme>
+  <programme start="20270103225505 +0800" stop="20270103233525 +0800" channel="山东新闻频道">
+    <title lang="zh">纪录片长山列岛</title>
+  </programme>
+  <programme start="20270103233525 +0800" stop="20270103235925 +0800" channel="山东新闻频道">
+    <title lang="zh">大医精诚</title>
+  </programme>
+  <programme start="20270103235925 +0800" stop="20270103235959 +0800" channel="山东新闻频道">
+    <title lang="zh">闪电大视野</title>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103061004 +0800" channel="齐鲁频道">
+    <title lang="zh">怒火英雄</title>
+  </programme>
+  <programme start="20270103061004 +0800" stop="20270103062704 +0800" channel="齐鲁频道">
+    <title lang="zh">小溪办事</title>
+  </programme>
+  <programme start="20270103062704 +0800" stop="20270103064209 +0800" channel="齐鲁频道">
+    <title lang="zh">每日新闻</title>
+  </programme>
+  <programme start="20270103064209 +0800" stop="20270103070309 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103070309 +0800" stop="20270103074749 +0800" channel="齐鲁频道">
+    <title lang="zh">终极对决</title>
+  </programme>
+  <programme start="20270103074749 +0800" stop="20270103083619 +0800" channel="齐鲁频道">
+    <title lang="zh">终极对决</title>
+  </programme>
+  <programme start="20270103083619 +0800" stop="20270103085619 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103085619 +0800" stop="20270103093619 +0800" channel="齐鲁频道">
+    <title lang="zh">终极对决</title>
+  </programme>
+  <programme start="20270103093619 +0800" stop="20270103100019 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103100019 +0800" stop="20270103104819 +0800" channel="齐鲁频道">
+    <title lang="zh">终极对决</title>
+  </programme>
+  <programme start="20270103104819 +0800" stop="20270103110949 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103110949 +0800" stop="20270103113004 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103113004 +0800" stop="20270103115445 +0800" channel="齐鲁频道">
+    <title lang="zh">小溪办事</title>
+  </programme>
+  <programme start="20270103115445 +0800" stop="20270103122045 +0800" channel="齐鲁频道">
+    <title lang="zh">法润齐鲁</title>
+  </programme>
+  <programme start="20270103122045 +0800" stop="20270103124445 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103124445 +0800" stop="20270103125650 +0800" channel="齐鲁频道">
+    <title lang="zh">现场直击</title>
+  </programme>
+  <programme start="20270103125650 +0800" stop="20270103131725 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103131725 +0800" stop="20270103135635 +0800" channel="齐鲁频道">
+    <title lang="zh">养父如山</title>
+  </programme>
+  <programme start="20270103135635 +0800" stop="20270103141805 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103141805 +0800" stop="20270103145105 +0800" channel="齐鲁频道">
+    <title lang="zh">养父如山</title>
+  </programme>
+  <programme start="20270103145105 +0800" stop="20270103151120 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103151120 +0800" stop="20270103155530 +0800" channel="齐鲁频道">
+    <title lang="zh">养父如山</title>
+  </programme>
+  <programme start="20270103155530 +0800" stop="20270103161705 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103161705 +0800" stop="20270103165445 +0800" channel="齐鲁频道">
+    <title lang="zh">养父如山</title>
+  </programme>
+  <programme start="20270103165445 +0800" stop="20270103174500 +0800" channel="齐鲁频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103174500 +0800" stop="20270103181500 +0800" channel="齐鲁频道">
+    <title lang="zh">小溪办事</title>
+  </programme>
+  <programme start="20270103181500 +0800" stop="20270103182500 +0800" channel="齐鲁频道">
+    <title lang="zh">现场直击</title>
+  </programme>
+  <programme start="20270103182500 +0800" stop="20270103192110 +0800" channel="齐鲁频道">
+    <title lang="zh">每日新闻</title>
+  </programme>
+  <programme start="20270103192110 +0800" stop="20270103200120 +0800" channel="齐鲁频道">
+    <title lang="zh">好政策到一线</title>
+  </programme>
+  <programme start="20270103200120 +0800" stop="20270103205630 +0800" channel="齐鲁频道">
+    <title lang="zh">逐风而上</title>
+  </programme>
+  <programme start="20270103205630 +0800" stop="20270103214100 +0800" channel="齐鲁频道">
+    <title lang="zh">逐风而上</title>
+  </programme>
+  <programme start="20270103214100 +0800" stop="20270103221835 +0800" channel="齐鲁频道">
+    <title lang="zh">逐风而上</title>
+  </programme>
+  <programme start="20270103221835 +0800" stop="20270103230118 +0800" channel="齐鲁频道">
+    <title lang="zh">怒火英雄</title>
+  </programme>
+  <programme start="20270103230118 +0800" stop="20270103234506 +0800" channel="齐鲁频道">
+    <title lang="zh">怒火英雄</title>
+  </programme>
+  <programme start="20270103234506 +0800" stop="20270103235959 +0800" channel="齐鲁频道">
+    <title lang="zh">怒火英雄</title>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103011100 +0800" channel="山东生活频道">
+    <title lang="zh">好品山东</title>
+  </programme>
+  <programme start="20270103011100 +0800" stop="20270103015400 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103015400 +0800" stop="20270103022400 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103022400 +0800" stop="20270103024400 +0800" channel="山东生活频道">
+    <title lang="zh">医案</title>
+  </programme>
+  <programme start="20270103024400 +0800" stop="20270103034800 +0800" channel="山东生活频道">
+    <title lang="zh">好品山东</title>
+  </programme>
+  <programme start="20270103034800 +0800" stop="20270103043000 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103043000 +0800" stop="20270103050000 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103050000 +0800" stop="20270103055400 +0800" channel="山东生活频道">
+    <title lang="zh">好品山东</title>
+  </programme>
+  <programme start="20270103055400 +0800" stop="20270103062500 +0800" channel="山东生活频道">
+    <title lang="zh">中国原产递</title>
+  </programme>
+  <programme start="20270103062500 +0800" stop="20270103070800 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103070800 +0800" stop="20270103074000 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103074000 +0800" stop="20270103080000 +0800" channel="山东生活频道">
+    <title lang="zh">乐享银龄</title>
+  </programme>
+  <programme start="20270103080000 +0800" stop="20270103082900 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103082900 +0800" stop="20270103085100 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103085100 +0800" stop="20270103092200 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103092200 +0800" stop="20270103094300 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103094300 +0800" stop="20270103101200 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103101200 +0800" stop="20270103103400 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103103400 +0800" stop="20270103110200 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103110200 +0800" stop="20270103112300 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103112300 +0800" stop="20270103115500 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103115500 +0800" stop="20270103123900 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103123900 +0800" stop="20270103125900 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103125900 +0800" stop="20270103133000 +0800" channel="山东生活频道">
+    <title lang="zh">中国原产递</title>
+  </programme>
+  <programme start="20270103133000 +0800" stop="20270103140300 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103140300 +0800" stop="20270103142500 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103142500 +0800" stop="20270103145200 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103145200 +0800" stop="20270103151400 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103151400 +0800" stop="20270103154400 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103154400 +0800" stop="20270103160600 +0800" channel="山东生活频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103160600 +0800" stop="20270103163900 +0800" channel="山东生活频道">
+    <title lang="zh">六姊妹</title>
+  </programme>
+  <programme start="20270103163900 +0800" stop="20270103171000 +0800" channel="山东生活频道">
+    <title lang="zh">乐享银龄</title>
+  </programme>
+  <programme start="20270103171000 +0800" stop="20270103175500 +0800" channel="山东生活频道">
+    <title lang="zh">纪录片</title>
+  </programme>
+  <programme start="20270103175500 +0800" stop="20270103191000 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103191000 +0800" stop="20270103194300 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103194300 +0800" stop="20270103201400 +0800" channel="山东生活频道">
+    <title lang="zh">名医话健康</title>
+  </programme>
+  <programme start="20270103201400 +0800" stop="20270103211000 +0800" channel="山东生活频道">
+    <title lang="zh">行进中国黄河篇</title>
+  </programme>
+  <programme start="20270103211000 +0800" stop="20270103212000 +0800" channel="山东生活频道">
+    <title lang="zh">福彩情怀</title>
+  </programme>
+  <programme start="20270103212000 +0800" stop="20270103215200 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103215200 +0800" stop="20270103222500 +0800" channel="山东生活频道">
+    <title lang="zh">中国原产递</title>
+  </programme>
+  <programme start="20270103222500 +0800" stop="20270103230600 +0800" channel="山东生活频道">
+    <title lang="zh">生活帮</title>
+  </programme>
+  <programme start="20270103230600 +0800" stop="20270103233600 +0800" channel="山东生活频道">
+    <title lang="zh">中国原产递</title>
+  </programme>
+  <programme start="20270103233600 +0800" stop="20270103235959 +0800" channel="山东生活频道">
+    <title lang="zh">健康生活帮</title>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103013000 +0800" channel="山东体育休闲频道">
     <title lang="zh">巅峰赛事</title>
   </programme>
-  <programme start="20270102014000 +0800" stop="20270102015000 +0800" channel="山东体育休闲频道">
+  <programme start="20270103013000 +0800" stop="20270103014000 +0800" channel="山东体育休闲频道">
     <title lang="zh">韵动至尚</title>
   </programme>
-  <programme start="20270102015000 +0800" stop="20270102032000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">超级赛场精编版</title>
-  </programme>
-  <programme start="20270102032000 +0800" stop="20270102045000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">巅峰赛事</title>
-  </programme>
-  <programme start="20270102045000 +0800" stop="20270102050000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">酷体育</title>
-  </programme>
-  <programme start="20270102050000 +0800" stop="20270102055600 +0800" channel="山东体育休闲频道">
-    <title lang="zh">联邦大作战</title>
-  </programme>
-  <programme start="20270102055600 +0800" stop="20270102060600 +0800" channel="山东体育休闲频道">
-    <title lang="zh">韵动至尚</title>
-  </programme>
-  <programme start="20270102060600 +0800" stop="20270102071500 +0800" channel="山东体育休闲频道">
-    <title lang="zh">天天耍大牌</title>
-  </programme>
-  <programme start="20270102071500 +0800" stop="20270102074500 +0800" channel="山东体育休闲频道">
-    <title lang="zh">真相百分百</title>
-  </programme>
-  <programme start="20270102074500 +0800" stop="20270102083000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">激情岁月</title>
-  </programme>
-  <programme start="20270102083000 +0800" stop="20270102092000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">绿茵剧场：人世间（11）</title>
-  </programme>
-  <programme start="20270102092000 +0800" stop="20270102095000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">绿茵剧场：人世间（12）</title>
-  </programme>
-  <programme start="20270102095000 +0800" stop="20270102102000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">真相百分百</title>
-  </programme>
-  <programme start="20270102102000 +0800" stop="20270102113000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">天天耍大牌</title>
-  </programme>
-  <programme start="20270102113000 +0800" stop="20270102120000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">真相百分百</title>
-  </programme>
-  <programme start="20270102120000 +0800" stop="20270102123900 +0800" channel="山东体育休闲频道">
-    <title lang="zh">山东体坛纵览</title>
-  </programme>
-  <programme start="20270102123900 +0800" stop="20270102125400 +0800" channel="山东体育休闲频道">
-    <title lang="zh">体育大观</title>
-  </programme>
-  <programme start="20270102125400 +0800" stop="20270102132400 +0800" channel="山东体育休闲频道">
-    <title lang="zh">真相百分百</title>
-  </programme>
-  <programme start="20270102132400 +0800" stop="20270102133400 +0800" channel="山东体育休闲频道">
-    <title lang="zh">韵动至尚</title>
-  </programme>
-  <programme start="20270102133400 +0800" stop="20270102134900 +0800" channel="山东体育休闲频道">
-    <title lang="zh">酷体育</title>
-  </programme>
-  <programme start="20270102134900 +0800" stop="20270102144000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">绿茵剧场：人世间（13）</title>
-  </programme>
-  <programme start="20270102144000 +0800" stop="20270102161000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">巅峰赛事</title>
-  </programme>
-  <programme start="20270102161000 +0800" stop="20270102164000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">韵动至尚</title>
-  </programme>
-  <programme start="20270102164000 +0800" stop="20270102165000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">体育新闻</title>
-  </programme>
-  <programme start="20270102165000 +0800" stop="20270102170000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">酷体育</title>
-  </programme>
-  <programme start="20270102170000 +0800" stop="20270102182500 +0800" channel="山东体育休闲频道">
-    <title lang="zh">联邦大作战</title>
-  </programme>
-  <programme start="20270102182500 +0800" stop="20270102183500 +0800" channel="山东体育休闲频道">
-    <title lang="zh">真相百分百</title>
-  </programme>
-  <programme start="20270102183500 +0800" stop="20270102202000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">天天耍大牌</title>
-  </programme>
-  <programme start="20270102202000 +0800" stop="20270102205000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">中超集锦</title>
-  </programme>
-  <programme start="20270102205000 +0800" stop="20270102210000 +0800" channel="山东体育休闲频道">
+  <programme start="20270103014000 +0800" stop="20270103015000 +0800" channel="山东体育休闲频道">
     <title lang="zh">好运山东</title>
   </programme>
-  <programme start="20270102210000 +0800" stop="20270102220000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">天天耍大牌</title>
+  <programme start="20270103015000 +0800" stop="20270103032000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">超级赛场</title>
   </programme>
-  <programme start="20270102220000 +0800" stop="20270102221000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">体育新闻</title>
+  <programme start="20270103032000 +0800" stop="20270103045000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">巅峰赛事</title>
   </programme>
-  <programme start="20270102221000 +0800" stop="20270102222000 +0800" channel="山东体育休闲频道">
+  <programme start="20270103045000 +0800" stop="20270103050000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">酷体育</title>
+  </programme>
+  <programme start="20270103050000 +0800" stop="20270103060500 +0800" channel="山东体育休闲频道">
+    <title lang="zh">联邦大作战</title>
+  </programme>
+  <programme start="20270103060500 +0800" stop="20270103061500 +0800" channel="山东体育休闲频道">
     <title lang="zh">韵动至尚</title>
   </programme>
-  <programme start="20270102222000 +0800" stop="20270102235000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">超级赛场精编版</title>
+  <programme start="20270103061500 +0800" stop="20270103072500 +0800" channel="山东体育休闲频道">
+    <title lang="zh">天天耍大牌</title>
   </programme>
-  <programme start="20270102235000 +0800" stop="20270102235959 +0800" channel="山东体育休闲频道">
+  <programme start="20270103072500 +0800" stop="20270103075500 +0800" channel="山东体育休闲频道">
+    <title lang="zh">真相百分百</title>
+  </programme>
+  <programme start="20270103075500 +0800" stop="20270103083000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">酷体育</title>
+  </programme>
+  <programme start="20270103083000 +0800" stop="20270103092000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">绿茵剧场：人世间（14）</title>
+  </programme>
+  <programme start="20270103092000 +0800" stop="20270103095000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">绿茵剧场：人世间（15）</title>
+  </programme>
+  <programme start="20270103095000 +0800" stop="20270103102000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">真相百分百</title>
+  </programme>
+  <programme start="20270103102000 +0800" stop="20270103113000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">天天耍大牌</title>
+  </programme>
+  <programme start="20270103113000 +0800" stop="20270103120000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">真相百分百</title>
+  </programme>
+  <programme start="20270103120000 +0800" stop="20270103123900 +0800" channel="山东体育休闲频道">
+    <title lang="zh">山东体坛纵览</title>
+  </programme>
+  <programme start="20270103123900 +0800" stop="20270103125400 +0800" channel="山东体育休闲频道">
+    <title lang="zh">体育大观</title>
+  </programme>
+  <programme start="20270103125400 +0800" stop="20270103132400 +0800" channel="山东体育休闲频道">
+    <title lang="zh">真相百分百</title>
+  </programme>
+  <programme start="20270103132400 +0800" stop="20270103141500 +0800" channel="山东体育休闲频道">
+    <title lang="zh">绿茵剧场：人世间（16）</title>
+  </programme>
+  <programme start="20270103141500 +0800" stop="20270103160500 +0800" channel="山东体育休闲频道">
+    <title lang="zh">巅峰赛事</title>
+  </programme>
+  <programme start="20270103160500 +0800" stop="20270103161500 +0800" channel="山东体育休闲频道">
     <title lang="zh">体育新闻</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102001600 +0800" channel="山东综艺频道">
+  <programme start="20270103161500 +0800" stop="20270103173000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">联邦大作战</title>
+  </programme>
+  <programme start="20270103173000 +0800" stop="20270103174000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">真相百分百</title>
+  </programme>
+  <programme start="20270103174000 +0800" stop="20270103192000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">天天耍大牌</title>
+  </programme>
+  <programme start="20270103192000 +0800" stop="20270103215000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">直播：2026/2027CBA常规赛第22轮：山东山高vs山西汾酒</title>
+  </programme>
+  <programme start="20270103215000 +0800" stop="20270103220000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">韵动至尚</title>
+  </programme>
+  <programme start="20270103220000 +0800" stop="20270103221000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">体育新闻</title>
+  </programme>
+  <programme start="20270103221000 +0800" stop="20270103222000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">韵动至尚</title>
+  </programme>
+  <programme start="20270103222000 +0800" stop="20270103235000 +0800" channel="山东体育休闲频道">
+    <title lang="zh">超级赛场</title>
+  </programme>
+  <programme start="20270103235000 +0800" stop="20270103235959 +0800" channel="山东体育休闲频道">
+    <title lang="zh">体育新闻</title>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103012100 +0800" channel="山东综艺频道">
+    <title lang="zh">唱响你的歌（梦想版）</title>
+  </programme>
+  <programme start="20270103012100 +0800" stop="20270103030500 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐向前冲冰雪季</title>
+  </programme>
+  <programme start="20270103030500 +0800" stop="20270103040700 +0800" channel="山东综艺频道">
+    <title lang="zh">唱响你的歌（梦想版）</title>
+  </programme>
+  <programme start="20270103040700 +0800" stop="20270103051700 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐向前冲</title>
+  </programme>
+  <programme start="20270103051700 +0800" stop="20270103061900 +0800" channel="山东综艺频道">
+    <title lang="zh">唱响你的歌（梦想版）</title>
+  </programme>
+  <programme start="20270103061900 +0800" stop="20270103064700 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐向前冲</title>
+  </programme>
+  <programme start="20270103064700 +0800" stop="20270103072700 +0800" channel="山东综艺频道">
     <title lang="zh">来点新滋味</title>
   </programme>
-  <programme start="20270102001600 +0800" stop="20270102011700 +0800" channel="山东综艺频道">
+  <programme start="20270103072700 +0800" stop="20270103082700 +0800" channel="山东综艺频道">
     <title lang="zh">唱响你的歌（梦想版）</title>
   </programme>
-  <programme start="20270102011700 +0800" stop="20270102022200 +0800" channel="山东综艺频道">
+  <programme start="20270103082700 +0800" stop="20270103093000 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲</title>
   </programme>
-  <programme start="20270102022200 +0800" stop="20270102032400 +0800" channel="山东综艺频道">
+  <programme start="20270103093000 +0800" stop="20270103103000 +0800" channel="山东综艺频道">
     <title lang="zh">唱响你的歌（梦想版）</title>
   </programme>
-  <programme start="20270102032400 +0800" stop="20270102042800 +0800" channel="山东综艺频道">
+  <programme start="20270103103000 +0800" stop="20270103121300 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲</title>
   </programme>
-  <programme start="20270102042800 +0800" stop="20270102053400 +0800" channel="山东综艺频道">
-    <title lang="zh">唱响你的歌（梦想版）</title>
-  </programme>
-  <programme start="20270102053400 +0800" stop="20270102063800 +0800" channel="山东综艺频道">
-    <title lang="zh">快乐向前冲</title>
-  </programme>
-  <programme start="20270102063800 +0800" stop="20270102065100 +0800" channel="山东综艺频道">
-    <title lang="zh">唱响你的歌（梦想版）</title>
-  </programme>
-  <programme start="20270102065100 +0800" stop="20270102073300 +0800" channel="山东综艺频道">
+  <programme start="20270103121300 +0800" stop="20270103125400 +0800" channel="山东综艺频道">
     <title lang="zh">来点新滋味</title>
   </programme>
-  <programme start="20270102073300 +0800" stop="20270102083400 +0800" channel="山东综艺频道">
-    <title lang="zh">唱响你的歌（梦想版）</title>
-  </programme>
-  <programme start="20270102083400 +0800" stop="20270102094000 +0800" channel="山东综艺频道">
-    <title lang="zh">快乐向前冲</title>
-  </programme>
-  <programme start="20270102094000 +0800" stop="20270102104000 +0800" channel="山东综艺频道">
-    <title lang="zh">唱响你的歌（梦想版）</title>
-  </programme>
-  <programme start="20270102104000 +0800" stop="20270102121300 +0800" channel="山东综艺频道">
-    <title lang="zh">快乐向前冲</title>
-  </programme>
-  <programme start="20270102121300 +0800" stop="20270102125300 +0800" channel="山东综艺频道">
-    <title lang="zh">来点新滋味</title>
-  </programme>
-  <programme start="20270102125300 +0800" stop="20270102133600 +0800" channel="山东综艺频道">
+  <programme start="20270103125400 +0800" stop="20270103135800 +0800" channel="山东综艺频道">
     <title lang="zh">中华家庭诗词擂台赛</title>
   </programme>
-  <programme start="20270102133600 +0800" stop="20270102150000 +0800" channel="山东综艺频道">
-    <title lang="zh">快乐向前冲</title>
+  <programme start="20270103135800 +0800" stop="20270103145900 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐向前冲冰雪季</title>
   </programme>
-  <programme start="20270102150000 +0800" stop="20270102154900 +0800" channel="山东综艺频道">
+  <programme start="20270103145900 +0800" stop="20270103154900 +0800" channel="山东综艺频道">
     <title lang="zh">纪录片-大河之洲</title>
   </programme>
-  <programme start="20270102154900 +0800" stop="20270102163800 +0800" channel="山东综艺频道">
+  <programme start="20270103154900 +0800" stop="20270103163800 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲</title>
   </programme>
-  <programme start="20270102163800 +0800" stop="20270102180000 +0800" channel="山东综艺频道">
+  <programme start="20270103163800 +0800" stop="20270103180100 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲冰雪季</title>
   </programme>
-  <programme start="20270102180000 +0800" stop="20270102185500 +0800" channel="山东综艺频道">
+  <programme start="20270103180100 +0800" stop="20270103185600 +0800" channel="山东综艺频道">
     <title lang="zh">桃花朵朵开</title>
   </programme>
-  <programme start="20270102185500 +0800" stop="20270102201600 +0800" channel="山东综艺频道">
+  <programme start="20270103185600 +0800" stop="20270103201600 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲冰雪季</title>
   </programme>
-  <programme start="20270102201600 +0800" stop="20270102205200 +0800" channel="山东综艺频道">
+  <programme start="20270103201600 +0800" stop="20270103205200 +0800" channel="山东综艺频道">
     <title lang="zh">桃花朵朵开</title>
   </programme>
-  <programme start="20270102205200 +0800" stop="20270102221200 +0800" channel="山东综艺频道">
-    <title lang="zh">来点新滋味</title>
+  <programme start="20270103205200 +0800" stop="20270103221700 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐大赢家</title>
   </programme>
-  <programme start="20270102221200 +0800" stop="20270102233600 +0800" channel="山东综艺频道">
+  <programme start="20270103221700 +0800" stop="20270103234000 +0800" channel="山东综艺频道">
     <title lang="zh">快乐向前冲冰雪季</title>
   </programme>
-  <programme start="20270102233600 +0800" stop="20270102235959 +0800" channel="山东综艺频道">
-    <title lang="zh">来点新滋味</title>
+  <programme start="20270103234000 +0800" stop="20270103235959 +0800" channel="山东综艺频道">
+    <title lang="zh">快乐大赢家</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102000500 +0800" channel="山东农科频道">
-    <title lang="zh">田间示范秀</title>
-  </programme>
-  <programme start="20270102000500 +0800" stop="20270102005200 +0800" channel="山东农科频道">
+  <programme start="20270103000000 +0800" stop="20270103005200 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102005200 +0800" stop="20270102010800 +0800" channel="山东农科频道">
+  <programme start="20270103005200 +0800" stop="20270103010800 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102010800 +0800" stop="20270102014200 +0800" channel="山东农科频道">
+  <programme start="20270103010800 +0800" stop="20270103014200 +0800" channel="山东农科频道">
     <title lang="zh">好品山东</title>
   </programme>
-  <programme start="20270102014200 +0800" stop="20270102021200 +0800" channel="山东农科频道">
+  <programme start="20270103014200 +0800" stop="20270103021200 +0800" channel="山东农科频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20270102021200 +0800" stop="20270102024800 +0800" channel="山东农科频道">
+  <programme start="20270103021200 +0800" stop="20270103024800 +0800" channel="山东农科频道">
     <title lang="zh">田间示范秀</title>
   </programme>
-  <programme start="20270102024800 +0800" stop="20270102032800 +0800" channel="山东农科频道">
+  <programme start="20270103024800 +0800" stop="20270103032800 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102032800 +0800" stop="20270102035500 +0800" channel="山东农科频道">
+  <programme start="20270103032800 +0800" stop="20270103035500 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102035500 +0800" stop="20270102045000 +0800" channel="山东农科频道">
+  <programme start="20270103035500 +0800" stop="20270103045000 +0800" channel="山东农科频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20270102045000 +0800" stop="20270102052200 +0800" channel="山东农科频道">
+  <programme start="20270103045000 +0800" stop="20270103052200 +0800" channel="山东农科频道">
     <title lang="zh">田间示范秀</title>
   </programme>
-  <programme start="20270102052200 +0800" stop="20270102060500 +0800" channel="山东农科频道">
+  <programme start="20270103052200 +0800" stop="20270103055000 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102060500 +0800" stop="20270102062200 +0800" channel="山东农科频道">
+  <programme start="20270103055000 +0800" stop="20270103055600 +0800" channel="山东农科频道">
     <title lang="zh">农事气象站</title>
   </programme>
-  <programme start="20270102062200 +0800" stop="20270102063800 +0800" channel="山东农科频道">
+  <programme start="20270103055600 +0800" stop="20270103061300 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102063800 +0800" stop="20270102072000 +0800" channel="山东农科频道">
+  <programme start="20270103061300 +0800" stop="20270103064200 +0800" channel="山东农科频道">
+    <title lang="zh">农广校之窗</title>
+  </programme>
+  <programme start="20270103064200 +0800" stop="20270103072500 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102072000 +0800" stop="20270102072600 +0800" channel="山东农科频道">
+  <programme start="20270103072500 +0800" stop="20270103073200 +0800" channel="山东农科频道">
     <title lang="zh">农事气象站</title>
   </programme>
-  <programme start="20270102072600 +0800" stop="20270102075800 +0800" channel="山东农科频道">
-    <title lang="zh">中国原产递</title>
-  </programme>
-  <programme start="20270102075800 +0800" stop="20270102083200 +0800" channel="山东农科频道">
+  <programme start="20270103073200 +0800" stop="20270103074100 +0800" channel="山东农科频道">
     <title lang="zh">山东良种工程</title>
   </programme>
-  <programme start="20270102083200 +0800" stop="20270102085500 +0800" channel="山东农科频道">
+  <programme start="20270103074100 +0800" stop="20270103080200 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102085500 +0800" stop="20270102093600 +0800" channel="山东农科频道">
+  <programme start="20270103080200 +0800" stop="20270103085200 +0800" channel="山东农科频道">
+    <title lang="zh">山东良种工程</title>
+  </programme>
+  <programme start="20270103085200 +0800" stop="20270103093400 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102093600 +0800" stop="20270102100300 +0800" channel="山东农科频道">
+  <programme start="20270103093400 +0800" stop="20270103100400 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102100300 +0800" stop="20270102102400 +0800" channel="山东农科频道">
+  <programme start="20270103100400 +0800" stop="20270103102500 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102102400 +0800" stop="20270102105200 +0800" channel="山东农科频道">
+  <programme start="20270103102500 +0800" stop="20270103105200 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102105200 +0800" stop="20270102111300 +0800" channel="山东农科频道">
+  <programme start="20270103105200 +0800" stop="20270103111300 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102111300 +0800" stop="20270102114000 +0800" channel="山东农科频道">
+  <programme start="20270103111300 +0800" stop="20270103114000 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102114000 +0800" stop="20270102120000 +0800" channel="山东农科频道">
+  <programme start="20270103114000 +0800" stop="20270103120100 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102120000 +0800" stop="20270102124000 +0800" channel="山东农科频道">
+  <programme start="20270103120100 +0800" stop="20270103124100 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102124000 +0800" stop="20270102131400 +0800" channel="山东农科频道">
+  <programme start="20270103124100 +0800" stop="20270103132900 +0800" channel="山东农科频道">
     <title lang="zh">纪录片</title>
   </programme>
-  <programme start="20270102131400 +0800" stop="20270102132900 +0800" channel="山东农科频道">
+  <programme start="20270103132900 +0800" stop="20270103134300 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102132900 +0800" stop="20270102135000 +0800" channel="山东农科频道">
+  <programme start="20270103134300 +0800" stop="20270103140700 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102135000 +0800" stop="20270102143000 +0800" channel="山东农科频道">
+  <programme start="20270103140700 +0800" stop="20270103144700 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102143000 +0800" stop="20270102145100 +0800" channel="山东农科频道">
+  <programme start="20270103144700 +0800" stop="20270103150700 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102145100 +0800" stop="20270102151900 +0800" channel="山东农科频道">
+  <programme start="20270103150700 +0800" stop="20270103153600 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102151900 +0800" stop="20270102154200 +0800" channel="山东农科频道">
+  <programme start="20270103153600 +0800" stop="20270103155800 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102154200 +0800" stop="20270102160900 +0800" channel="山东农科频道">
+  <programme start="20270103155800 +0800" stop="20270103162800 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102160900 +0800" stop="20270102163500 +0800" channel="山东农科频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103162800 +0800" stop="20270103164800 +0800" channel="山东农科频道">
+    <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20270102163500 +0800" stop="20270102170600 +0800" channel="山东农科频道">
+  <programme start="20270103164800 +0800" stop="20270103171800 +0800" channel="山东农科频道">
     <title lang="zh">好好的时光</title>
   </programme>
-  <programme start="20270102170600 +0800" stop="20270102172800 +0800" channel="山东农科频道">
+  <programme start="20270103171800 +0800" stop="20270103174300 +0800" channel="山东农科频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102172800 +0800" stop="20270102180800 +0800" channel="山东农科频道">
+  <programme start="20270103174300 +0800" stop="20270103175200 +0800" channel="山东农科频道">
     <title lang="zh">山东良种工程</title>
   </programme>
-  <programme start="20270102180800 +0800" stop="20270102184900 +0800" channel="山东农科频道">
+  <programme start="20270103175200 +0800" stop="20270103180100 +0800" channel="山东农科频道">
+    <title lang="zh">专题</title>
+  </programme>
+  <programme start="20270103180100 +0800" stop="20270103184200 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102184900 +0800" stop="20270102192100 +0800" channel="山东农科频道">
+  <programme start="20270103184200 +0800" stop="20270103191700 +0800" channel="山东农科频道">
     <title lang="zh">健康生活帮</title>
   </programme>
-  <programme start="20270102192100 +0800" stop="20270102193000 +0800" channel="山东农科频道">
+  <programme start="20270103191700 +0800" stop="20270103193000 +0800" channel="山东农科频道">
     <title lang="zh">农事气象站</title>
   </programme>
-  <programme start="20270102193000 +0800" stop="20270102195000 +0800" channel="山东农科频道">
+  <programme start="20270103193000 +0800" stop="20270103195000 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102195000 +0800" stop="20270102195800 +0800" channel="山东农科频道">
+  <programme start="20270103195000 +0800" stop="20270103195800 +0800" channel="山东农科频道">
     <title lang="zh">农事气象站</title>
   </programme>
-  <programme start="20270102195800 +0800" stop="20270102200800 +0800" channel="山东农科频道">
+  <programme start="20270103195800 +0800" stop="20270103200600 +0800" channel="山东农科频道">
     <title lang="zh">农产之美</title>
   </programme>
-  <programme start="20270102200800 +0800" stop="20270102204700 +0800" channel="山东农科频道">
+  <programme start="20270103200600 +0800" stop="20270103204700 +0800" channel="山东农科频道">
     <title lang="zh">乡村季风+种地宝典</title>
   </programme>
-  <programme start="20270102204700 +0800" stop="20270102211700 +0800" channel="山东农科频道">
-    <title lang="zh">专题</title>
+  <programme start="20270103204700 +0800" stop="20270103211700 +0800" channel="山东农科频道">
+    <title lang="zh">名医话健康</title>
   </programme>
-  <programme start="20270102211700 +0800" stop="20270102215100 +0800" channel="山东农科频道">
+  <programme start="20270103211700 +0800" stop="20270103215100 +0800" channel="山东农科频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20270102215100 +0800" stop="20270102220300 +0800" channel="山东农科频道">
+  <programme start="20270103215100 +0800" stop="20270103220600 +0800" channel="山东农科频道">
     <title lang="zh">农产之美</title>
   </programme>
-  <programme start="20270102220300 +0800" stop="20270102222300 +0800" channel="山东农科频道">
+  <programme start="20270103220600 +0800" stop="20270103222300 +0800" channel="山东农科频道">
     <title lang="zh">山东三农新闻联播</title>
   </programme>
-  <programme start="20270102222300 +0800" stop="20270102224000 +0800" channel="山东农科频道">
+  <programme start="20270103222300 +0800" stop="20270103224000 +0800" channel="山东农科频道">
     <title lang="zh">山东良种工程</title>
   </programme>
-  <programme start="20270102224000 +0800" stop="20270102232800 +0800" channel="山东农科频道">
+  <programme start="20270103224000 +0800" stop="20270103232800 +0800" channel="山东农科频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20270102232800 +0800" stop="20270102235959 +0800" channel="山东农科频道">
+  <programme start="20270103232800 +0800" stop="20270103235959 +0800" channel="山东农科频道">
     <title lang="zh">田间示范秀</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102054600 +0800" channel="山东文旅频道">
-    <title lang="zh">文物里的山东</title>
-  </programme>
-  <programme start="20270102054600 +0800" stop="20270102063800 +0800" channel="山东文旅频道">
+  <programme start="20270103000000 +0800" stop="20270103064300 +0800" channel="山东文旅频道">
     <title lang="zh">玉鉴文明</title>
   </programme>
-  <programme start="20270102063800 +0800" stop="20270102073000 +0800" channel="山东文旅频道">
+  <programme start="20270103064300 +0800" stop="20270103073500 +0800" channel="山东文旅频道">
     <title lang="zh">玉鉴文明</title>
   </programme>
-  <programme start="20270102073000 +0800" stop="20270102080100 +0800" channel="山东文旅频道">
+  <programme start="20270103073500 +0800" stop="20270103080500 +0800" channel="山东文旅频道">
     <title lang="zh">光影视界</title>
   </programme>
-  <programme start="20270102080100 +0800" stop="20270102082400 +0800" channel="山东文旅频道">
+  <programme start="20270103080500 +0800" stop="20270103082800 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102082400 +0800" stop="20270102085800 +0800" channel="山东文旅频道">
+  <programme start="20270103082800 +0800" stop="20270103085800 +0800" channel="山东文旅频道">
     <title lang="zh">光影视界</title>
   </programme>
-  <programme start="20270102085800 +0800" stop="20270102092000 +0800" channel="山东文旅频道">
+  <programme start="20270103085800 +0800" stop="20270103092000 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102092000 +0800" stop="20270102095200 +0800" channel="山东文旅频道">
+  <programme start="20270103092000 +0800" stop="20270103095300 +0800" channel="山东文旅频道">
     <title lang="zh">光影视界</title>
   </programme>
-  <programme start="20270102095200 +0800" stop="20270102101400 +0800" channel="山东文旅频道">
+  <programme start="20270103095300 +0800" stop="20270103101500 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102101400 +0800" stop="20270102105300 +0800" channel="山东文旅频道">
-    <title lang="zh">等着我上午版</title>
+  <programme start="20270103101500 +0800" stop="20270103105400 +0800" channel="山东文旅频道">
+    <title lang="zh">等着我</title>
   </programme>
-  <programme start="20270102105300 +0800" stop="20270102111300 +0800" channel="山东文旅频道">
+  <programme start="20270103105400 +0800" stop="20270103111400 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102111300 +0800" stop="20270102115300 +0800" channel="山东文旅频道">
-    <title lang="zh">等着我中午版</title>
+  <programme start="20270103111400 +0800" stop="20270103115400 +0800" channel="山东文旅频道">
+    <title lang="zh">等着我</title>
   </programme>
-  <programme start="20270102115300 +0800" stop="20270102121500 +0800" channel="山东文旅频道">
+  <programme start="20270103115400 +0800" stop="20270103121600 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102121500 +0800" stop="20270102124200 +0800" channel="山东文旅频道">
+  <programme start="20270103121600 +0800" stop="20270103124500 +0800" channel="山东文旅频道">
     <title lang="zh">纪录片：数智寻古</title>
   </programme>
-  <programme start="20270102124200 +0800" stop="20270102130500 +0800" channel="山东文旅频道">
+  <programme start="20270103124500 +0800" stop="20270103130800 +0800" channel="山东文旅频道">
     <title lang="zh">非遗风物记</title>
   </programme>
-  <programme start="20270102130500 +0800" stop="20270102132600 +0800" channel="山东文旅频道">
+  <programme start="20270103130800 +0800" stop="20270103133000 +0800" channel="山东文旅频道">
     <title lang="zh">行进中国</title>
   </programme>
-  <programme start="20270102132600 +0800" stop="20270102133800 +0800" channel="山东文旅频道">
+  <programme start="20270103133000 +0800" stop="20270103134100 +0800" channel="山东文旅频道">
     <title lang="zh">“儒”此有趣</title>
   </programme>
-  <programme start="20270102133800 +0800" stop="20270102140600 +0800" channel="山东文旅频道">
-    <title lang="zh">家有藏宝下午版</title>
+  <programme start="20270103134100 +0800" stop="20270103141000 +0800" channel="山东文旅频道">
+    <title lang="zh">家有藏宝</title>
   </programme>
-  <programme start="20270102140600 +0800" stop="20270102142600 +0800" channel="山东文旅频道">
+  <programme start="20270103141000 +0800" stop="20270103143000 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102142600 +0800" stop="20270102145600 +0800" channel="山东文旅频道">
-    <title lang="zh">超级萌宝秀之益童之旅</title>
+  <programme start="20270103143000 +0800" stop="20270103151500 +0800" channel="山东文旅频道">
+    <title lang="zh">纪录片：义净</title>
   </programme>
-  <programme start="20270102145600 +0800" stop="20270102151600 +0800" channel="山东文旅频道">
-    <title lang="zh">行进中国</title>
+  <programme start="20270103151500 +0800" stop="20270103154600 +0800" channel="山东文旅频道">
+    <title lang="zh">等着我</title>
   </programme>
-  <programme start="20270102151600 +0800" stop="20270102154800 +0800" channel="山东文旅频道">
-    <title lang="zh">等着我下午版</title>
-  </programme>
-  <programme start="20270102154800 +0800" stop="20270102160900 +0800" channel="山东文旅频道">
+  <programme start="20270103154600 +0800" stop="20270103160800 +0800" channel="山东文旅频道">
     <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102160900 +0800" stop="20270102161800 +0800" channel="山东文旅频道">
-    <title lang="zh">“国宝”时刻</title>
+  <programme start="20270103160800 +0800" stop="20270103161800 +0800" channel="山东文旅频道">
+    <title lang="zh">纪录片：国宝在山东</title>
   </programme>
-  <programme start="20270102161800 +0800" stop="20270102162500 +0800" channel="山东文旅频道">
-    <title lang="zh">山东文旅报道白天版</title>
-  </programme>
-  <programme start="20270102162500 +0800" stop="20270102165000 +0800" channel="山东文旅频道">
-    <title lang="zh">专题</title>
-  </programme>
-  <programme start="20270102165000 +0800" stop="20270102171500 +0800" channel="山东文旅频道">
-    <title lang="zh">齐鲁青未了</title>
-  </programme>
-  <programme start="20270102171500 +0800" stop="20270102174400 +0800" channel="山东文旅频道">
-    <title lang="zh">齐鲁青未了</title>
-  </programme>
-  <programme start="20270102174400 +0800" stop="20270102181400 +0800" channel="山东文旅频道">
-    <title lang="zh">齐鲁青未了</title>
-  </programme>
-  <programme start="20270102181400 +0800" stop="20270102184400 +0800" channel="山东文旅频道">
-    <title lang="zh">齐鲁青未了</title>
-  </programme>
-  <programme start="20270102184400 +0800" stop="20270102191400 +0800" channel="山东文旅频道">
-    <title lang="zh">齐鲁青未了</title>
-  </programme>
-  <programme start="20270102191400 +0800" stop="20270102192800 +0800" channel="山东文旅频道">
+  <programme start="20270103161800 +0800" stop="20270103162500 +0800" channel="山东文旅频道">
     <title lang="zh">山东文旅报道</title>
   </programme>
-  <programme start="20270102192800 +0800" stop="20270102194000 +0800" channel="山东文旅频道">
-    <title lang="zh">汽车生活</title>
+  <programme start="20270103162500 +0800" stop="20270103165000 +0800" channel="山东文旅频道">
+    <title lang="zh">专题</title>
   </programme>
-  <programme start="20270102194000 +0800" stop="20270102203700 +0800" channel="山东文旅频道">
-    <title lang="zh">家有藏宝晚间版</title>
+  <programme start="20270103165000 +0800" stop="20270103171600 +0800" channel="山东文旅频道">
+    <title lang="zh">齐鲁青未了</title>
   </programme>
-  <programme start="20270102203700 +0800" stop="20270102210500 +0800" channel="山东文旅频道">
-    <title lang="zh">等着我晚间版</title>
+  <programme start="20270103171600 +0800" stop="20270103174500 +0800" channel="山东文旅频道">
+    <title lang="zh">齐鲁青未了</title>
   </programme>
-  <programme start="20270102210500 +0800" stop="20270102212800 +0800" channel="山东文旅频道">
+  <programme start="20270103174500 +0800" stop="20270103181400 +0800" channel="山东文旅频道">
+    <title lang="zh">齐鲁青未了</title>
+  </programme>
+  <programme start="20270103181400 +0800" stop="20270103184400 +0800" channel="山东文旅频道">
+    <title lang="zh">齐鲁青未了</title>
+  </programme>
+  <programme start="20270103184400 +0800" stop="20270103191300 +0800" channel="山东文旅频道">
+    <title lang="zh">齐鲁青未了</title>
+  </programme>
+  <programme start="20270103191300 +0800" stop="20270103193000 +0800" channel="山东文旅频道">
+    <title lang="zh">山东文旅报道</title>
+  </programme>
+  <programme start="20270103193000 +0800" stop="20270103202600 +0800" channel="山东文旅频道">
+    <title lang="zh">家有藏宝</title>
+  </programme>
+  <programme start="20270103202600 +0800" stop="20270103205400 +0800" channel="山东文旅频道">
+    <title lang="zh">等着我</title>
+  </programme>
+  <programme start="20270103205400 +0800" stop="20270103211800 +0800" channel="山东文旅频道">
     <title lang="zh">非遗风物记</title>
   </programme>
-  <programme start="20270102212800 +0800" stop="20270102215900 +0800" channel="山东文旅频道">
+  <programme start="20270103211800 +0800" stop="20270103214700 +0800" channel="山东文旅频道">
     <title lang="zh">纪录片：数智寻古</title>
   </programme>
-  <programme start="20270102215900 +0800" stop="20270102222800 +0800" channel="山东文旅频道">
-    <title lang="zh">家有藏宝下午版</title>
+  <programme start="20270103214700 +0800" stop="20270103221900 +0800" channel="山东文旅频道">
+    <title lang="zh">家有藏宝</title>
   </programme>
-  <programme start="20270102222800 +0800" stop="20270102232200 +0800" channel="山东文旅频道">
+  <programme start="20270103221900 +0800" stop="20270103231300 +0800" channel="山东文旅频道">
     <title lang="zh">玉鉴文明</title>
   </programme>
-  <programme start="20270102232200 +0800" stop="20270102235959 +0800" channel="山东文旅频道">
+  <programme start="20270103231300 +0800" stop="20270103235959 +0800" channel="山东文旅频道">
     <title lang="zh">尼山杏坛</title>
   </programme>
-  <programme start="20270102000000 +0800" stop="20270102000100 +0800" channel="山东少儿频道">
-    <title lang="zh">动画片：《猪猪侠之竞速小英雄2》</title>
-  </programme>
-  <programme start="20270102000100 +0800" stop="20270102060000 +0800" channel="山东少儿频道">
+  <programme start="20270103000000 +0800" stop="20270103060000 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者1》</title>
   </programme>
-  <programme start="20270102060000 +0800" stop="20270102073000 +0800" channel="山东少儿频道">
+  <programme start="20270103060000 +0800" stop="20270103073000 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《超级语文课第四季》</title>
   </programme>
-  <programme start="20270102073000 +0800" stop="20270102073700 +0800" channel="山东少儿频道">
+  <programme start="20270103073000 +0800" stop="20270103073700 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《国宝在山东第二季》</title>
   </programme>
-  <programme start="20270102073700 +0800" stop="20270102075800 +0800" channel="山东少儿频道">
+  <programme start="20270103073700 +0800" stop="20270103075800 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《成长没烦恼》</title>
   </programme>
-  <programme start="20270102075800 +0800" stop="20270102081000 +0800" channel="山东少儿频道">
+  <programme start="20270103075800 +0800" stop="20270103081000 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《科普总动员》</title>
   </programme>
-  <programme start="20270102081000 +0800" stop="20270102091200 +0800" channel="山东少儿频道">
+  <programme start="20270103081000 +0800" stop="20270103091300 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者13之破界山海诀》</title>
   </programme>
-  <programme start="20270102091200 +0800" stop="20270102102000 +0800" channel="山东少儿频道">
+  <programme start="20270103091300 +0800" stop="20270103102000 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《熊出没之丛林总动员》</title>
   </programme>
-  <programme start="20270102102000 +0800" stop="20270102103100 +0800" channel="山东少儿频道">
+  <programme start="20270103102000 +0800" stop="20270103103100 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《国学小名士》精彩片段</title>
   </programme>
-  <programme start="20270102103100 +0800" stop="20270102115200 +0800" channel="山东少儿频道">
+  <programme start="20270103103100 +0800" stop="20270103115100 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者10奇侠大营救》</title>
   </programme>
-  <programme start="20270102115200 +0800" stop="20270102120300 +0800" channel="山东少儿频道">
+  <programme start="20270103115100 +0800" stop="20270103120200 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《国学小名士》精彩片段</title>
   </programme>
-  <programme start="20270102120300 +0800" stop="20270102130700 +0800" channel="山东少儿频道">
+  <programme start="20270103120200 +0800" stop="20270103130600 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《熊出没之小小世界》</title>
   </programme>
-  <programme start="20270102130700 +0800" stop="20270102142600 +0800" channel="山东少儿频道">
+  <programme start="20270103130600 +0800" stop="20270103142500 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者10奇侠大营救》</title>
   </programme>
-  <programme start="20270102142600 +0800" stop="20270102143700 +0800" channel="山东少儿频道">
+  <programme start="20270103142500 +0800" stop="20270103143700 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《国学小名士》精彩片段</title>
   </programme>
-  <programme start="20270102143700 +0800" stop="20270102154600 +0800" channel="山东少儿频道">
+  <programme start="20270103143700 +0800" stop="20270103154600 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《熊出没之夏日连连看》</title>
   </programme>
-  <programme start="20270102154600 +0800" stop="20270102155600 +0800" channel="山东少儿频道">
+  <programme start="20270103154600 +0800" stop="20270103155600 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《国学小名士》精彩片段</title>
   </programme>
-  <programme start="20270102155600 +0800" stop="20270102170000 +0800" channel="山东少儿频道">
+  <programme start="20270103155600 +0800" stop="20270103170000 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者11狂野新宇宙》</title>
   </programme>
-  <programme start="20270102170000 +0800" stop="20270102172000 +0800" channel="山东少儿频道">
+  <programme start="20270103170000 +0800" stop="20270103180600 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《熊熊帮帮团4》</title>
   </programme>
-  <programme start="20270102172000 +0800" stop="20270102173200 +0800" channel="山东少儿频道">
-    <title lang="zh">节目：《科普总动员》</title>
-  </programme>
-  <programme start="20270102173200 +0800" stop="20270102180500 +0800" channel="山东少儿频道">
-    <title lang="zh">动画片：《熊熊帮帮团4》</title>
-  </programme>
-  <programme start="20270102180500 +0800" stop="20270102183900 +0800" channel="山东少儿频道">
-    <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者11狂野新宇宙》</title>
-  </programme>
-  <programme start="20270102183900 +0800" stop="20270102191100 +0800" channel="山东少儿频道">
+  <programme start="20270103180600 +0800" stop="20270103191200 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者12之古古怪界有古怪》</title>
   </programme>
-  <programme start="20270102191100 +0800" stop="20270102193000 +0800" channel="山东少儿频道">
+  <programme start="20270103191200 +0800" stop="20270103193100 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《夏小姨的心理课》</title>
   </programme>
-  <programme start="20270102193000 +0800" stop="20270102195000 +0800" channel="山东少儿频道">
+  <programme start="20270103193100 +0800" stop="20270103195100 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《成长没烦恼》</title>
   </programme>
-  <programme start="20270102195000 +0800" stop="20270102202900 +0800" channel="山东少儿频道">
+  <programme start="20270103195100 +0800" stop="20270103202900 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《熊出没之神奇宝物》</title>
   </programme>
-  <programme start="20270102202900 +0800" stop="20270102210900 +0800" channel="山东少儿频道">
+  <programme start="20270103202900 +0800" stop="20270103211000 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《童声嘹亮》</title>
   </programme>
-  <programme start="20270102210900 +0800" stop="20270102220600 +0800" channel="山东少儿频道">
+  <programme start="20270103211000 +0800" stop="20270103220700 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《喜羊羊与灰太狼羊村守护者8之心世界奇遇》</title>
   </programme>
-  <programme start="20270102220600 +0800" stop="20270102232200 +0800" channel="山东少儿频道">
+  <programme start="20270103220700 +0800" stop="20270103232200 +0800" channel="山东少儿频道">
     <title lang="zh">节目：《2025中华家庭诗词擂台赛》</title>
   </programme>
-  <programme start="20270102232200 +0800" stop="20270102235959 +0800" channel="山东少儿频道">
+  <programme start="20270103232200 +0800" stop="20270103235959 +0800" channel="山东少儿频道">
     <title lang="zh">动画片：《猪猪侠之竞速小英雄2》</title>
   </programme>
 </tv>
